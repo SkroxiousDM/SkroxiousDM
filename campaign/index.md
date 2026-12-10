@@ -1,35 +1,28 @@
 ---
-title: Curse of Strahd
-subtitle: Campaign reference & archival material
+layout: default
+title: "Ruins of Symbaroum X Curse of Strahd: Reloaded"
+subtitle: "Campaign reference & archival material"
 permalink: /campaign/
 ---
-> Campaign spoilers: consult your GM before browsing. Spoiler labels are notices, not access restrictions.
 
-## Campaign reference
+## House Rules
 
-These notes open as themed pages on this website. The original Markdown files remain the source of their content.
+- [House Rules Index]({{ '/house-rules/' | relative_url }})
+- [Class]({{ '/reference/classes/class/' | relative_url }})
+- [Spell Lists]({{ '/reference/spells/spell-lists/0-spell-lists/' | relative_url }})
+- [General Feats]({{ '/reference/feats/general-feats/' | relative_url }})
+- [Class Feats]({{ '/reference/feats/class-feats/' | relative_url }})
+- [Equipment]({{ '/reference/equipment/equipment/' | relative_url }})
 
-- [Reference library — all published documentation]({{ '/reference/' | relative_url }})
-- [House rules — complete index]({{ '/house-rules/' | relative_url }})
-- [Places and persons of interest]({{ '/campaign/places-and-persons/' | relative_url }}) — campaign reference and session recollections.
-- [Player hooks and backgrounds]({{ '/campaign/player-hooks/' | relative_url }}) — character connections; ask your GM which hooks are available.
+## Campaign
 
-## GM notes
+- [Player Primer]({{ '/reference/start-here/player-primer/' | relative_url }})
+- [The Party]({{ '/campaign/chronicle/player-characters/party/' | relative_url }})
+- [Ireena's Journal]({{ '/campaign/chronicle/recap/party-journal/' | relative_url }})
+- [Quests]({{ '/campaign/quests-and-lore/quests/quests/' | relative_url }})
+- [Lore]({{ '/campaign/quests-and-lore/lore/lore-contents/' | relative_url }})
 
-- [Treasure]({{ '/campaign/treasure/' | relative_url }})
-- [Strahd answers]({{ '/campaign/strahd-answers/' | relative_url }})
-- [Exethanter]({{ '/campaign/exethanter/' | relative_url }})
-- [Creepy mirror scene]({{ '/campaign/creepy-mirror/' | relative_url }})
-- [Dining hall description]({{ '/campaign/dining-hall/' | relative_url }})
-
-## Campaign libraries
-
-- [Characters and recaps]({{ '/campaign/chronicle/' | relative_url }})
-- [Quests, journals, and lore]({{ '/campaign/quests-and-lore/' | relative_url }})
-
-## Unpublished source archives
-
-These links open GitHub source material, not published web editions:
-
-- [Curse of Strahd Reloaded archive — excluded from publishing](https://github.com/SkroxiousDM/SkroxiousDM/tree/main/docs/Curse-of-Strahd-Reloaded-main)
-- [A Sword of Sunlight — source only; conversion deferred](https://github.com/SkroxiousDM/SkroxiousDM/blob/main/Arc_S-A_Sword_of_Sunlight.md)
+  
+Hey, I'm SkroxiousDM, here in this collection of pages are a bunch of Homebrew rules I use in my 5e games.<br>
+This is also the repository for my latest campaign [DragnaCarta's Curse of Strahd Re-Reloaded](https://www.strahdreloaded.com)<br>
+*__MonD'n'Day Crew stay out of the link above.__*
