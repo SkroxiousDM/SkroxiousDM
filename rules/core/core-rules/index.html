@@ -94,6 +94,69 @@ Beliefs, Goals, and Instincts are the primary engine for earning Tychē
 Points and XP.</p></li>
 </ol>
 <h2 id="core-core-resolution">2. Core Resolution</h2>
+<p><strong>Action sequence.</strong> Most actions follow this order.
+Each step names the section that holds its rules; this list doesn’t
+replace them.</p>
+<ol>
+<li><p><strong>Goal and approach.</strong> Say what you want to
+accomplish and how (<a href="#core-roll">§2.1</a>).</p></li>
+<li><p><strong>Permission and requirement.</strong> Confirm the
+character can attempt it (<a
+href="#core-difficulty-ladder">§2.2</a>). Agree what accomplishing
+the goal takes, and what a smaller result achieves (<a
+href="#core-roll">§2.1</a>).</p></li>
+<li><p><strong>Difficulty and danger.</strong> The GM sets the
+Difficulty or names the opposing procedure, names the danger, states
+unavoidable costs separately and, if the action is Risky, its rating (<a
+href="#core-roll">§2.1</a>, <a
+href="#core-risky-rolls">§2.7</a>).</p></li>
+<li><p><strong>Before the roll.</strong> Declare and pay bonus dice (<a
+href="#core-bonus-dice-effort">§2.4</a>).</p></li>
+<li><p><strong>Roll.</strong> Retain the Complication die and the
+highest other action die, then resolve any dice manipulation (<a
+href="#core-roll">§2.1</a>, <a
+href="#core-dice-manipulation">§2.8</a>).</p></li>
+<li><p><strong>Outcome and Power.</strong> Compare the total with the
+Difficulty, classify the outcome and generate Power (<a
+href="#core-outcomes">§2.5</a>).</p></li>
+<li><p><strong>Complications.</strong> The GM states every
+complication’s concrete consequence and severity at the same time. For
+each one, you choose whether to buy it off with Woe (<a
+href="#core-doubles">§2.6</a>).</p></li>
+<li><p><strong>Buy the result.</strong> Spend Power on Effects (<a
+href="#core-effects">§5</a>). Power bought after success with
+Effort or Weal joins the budget and can fund Effects, mitigation or both
+(<a href="#core-bonus-dice-effort">§2.4</a>, <a
+href="#core-weal">§9.1</a>). Keep enough for the Effect agreed
+before the roll.</p></li>
+<li><p><strong>Mitigate and Resist.</strong> For each complication not
+bought off, spend surplus Power to mitigate it, then Resist what remains
+once if permitted (<a href="#core-doubles">§2.6</a>).</p></li>
+<li><p><strong>Record.</strong> Note progress, lasting facts and
+resource changes (<a href="#core-effects">§5</a>), then return to
+the fiction.</p></li>
+</ol>
+<p><strong>Success isn’t the goal.</strong> A successful roll lets you
+buy Effects; the Effects you buy are what the action accomplishes. If
+they meet the requirement agreed before the roll, the goal is achieved.
+If they fall short, record the progress they make. A complication can’t
+cancel or empty a purchased Effect, and a Failure with a Benefit is a
+fictional opening, not a success (<a
+href="#core-outcomes">§2.5</a>).</p>
+<p><strong>Cases that change the sequence.</strong></p>
+<ul>
+<li><p><strong>Automatic success</strong> replaces the roll and uses its
+own stated Power award and restrictions (<a
+href="#core-outcomes">§2.5</a>, <a
+href="#core-bonus-dice-effort">§2.4</a>).</p></li>
+<li><p><strong>Versus tests</strong> compare opposing totals instead of
+using a Difficulty (<a href="#core-outcomes">§2.5</a>).</p></li>
+<li><p><strong>Scripted conflicts</strong> keep their own scripting,
+interaction, permitted-Effect and timing rules (<a
+href="#core-conflict-system">§10</a>, <a
+href="#core-costs-failures-complications">§10.7</a>). Where they
+differ from this list, they decide.</p></li>
+</ul>
 <h3 id="core-roll">2.1 The Roll</h3>
 <p><strong>Declare the goal first.</strong> Before rolling, say what you
 want to accomplish and how. Agree which Effects can express it and what
@@ -346,12 +409,12 @@ turn a failure into a success.</p></li>
 <p>Example: Effort Level 2 lets you buy one bonus die before the roll,
 then spend again for +1 Power if you succeed.</p>
 <p>Eligible automatic successes also permit post-success Power
-purchases. Establish the specified Power award, then purchase Power
-before allocation and mitigation. Normal pool costs, Effort limits and
-explicit restrictions still apply. Lost, tied and trumped actions don’t
-qualify; two opposing automatic successes that produce a stalemate don’t
-qualify either. Bonus-die purchases have no effect on an action roll
-that isn’t made.</p>
+purchases. Establish the specified Power award, then purchase Power with
+the timing in <a href="#core-doubles">§2.6</a>. Normal pool costs,
+Effort limits and explicit restrictions still apply. Lost, tied and
+trumped actions don’t qualify; two opposing automatic successes that
+produce a stalemate don’t qualify either. Bonus-die purchases have no
+effect on an action roll that isn’t made.</p>
 <p><strong>Paying costs.</strong> Pay Effort and Help in full; you can’t
 spend points a pool doesn’t have unless a rule says so (<a
 href="#core-running-dry">§6.1</a>). Paying the last point runs the
@@ -410,10 +473,6 @@ Power, +1 per full 3 points above Difficulty. Clean Success and Success
 with Complication generate the same Power. Critical Success adds +1
 Power and a flourish fitting the purchased result, not an unpaid Effect
 or mechanical benefit.</p>
-<p><strong>Failure Power.</strong> Failure generates no Power, including
-Tag Power, and no automatic failure Woe. Accepting, mitigating or
-Resisting a complication grants no replacement Woe. Other explicit Woe
-triggers retain their own rules.</p>
 <p><strong>Tag Power.</strong> Each relevant tag supplies <strong>+1
 Power</strong>, <strong>maximum +2 per action</strong>. A tag is
 relevant only when it materially supports the declared approach; being
@@ -429,6 +488,10 @@ purchases meet the requirement agreed before the roll, the goal is
 achieved; if they fall short, record the progress they make. Any Power
 you don't spend becomes <strong>Weal</strong> (party pool, max 6), and
 accomplishes nothing in the fiction now.</p>
+<p><strong>Failure Power.</strong> Failure generates no Power, including
+Tag Power, and no automatic failure Woe. Accepting, mitigating or
+Resisting a complication grants no replacement Woe. Other explicit Woe
+triggers retain their own rules.</p>
 <p><strong>Failure with a Benefit.</strong> The attempt fails. The GM
 names a useful fictional opening arising from the attempt and informed
 by the approach. It may reveal another route, clarify an obstacle or
@@ -581,6 +644,12 @@ desired.</p></li>
 desired.</p></li>
 <li><p>Resolve what remains.</p></li>
 </ol>
+<p><strong>Power bought after success.</strong> Power bought with Effort
+(<a href="#core-bonus-dice-effort">§2.4</a>) or Weal (<a
+href="#core-weal">§9.1</a>) after a success is assigned once every
+complication has been described and the Woe buyoff choices made. It
+joins the action’s Power and can fund Effects, mitigation or both. No
+more Power can be bought once Resistance begins.</p>
 <p>Before resources are committed, the GM explains what reduction
 changes in the fiction. Each distinct complication receives its own
 severity, buyoff decision, mitigation and possible Resistance. Don’t
@@ -3564,10 +3633,11 @@ immobilise or render someone helpless.</p>
 <p>An ongoing hindrance needs its own name, tier or rating, scope and
 removal condition (<a href="#core-effects">§5</a>), and Impede and
 other tactical effects don’t become statuses or Conditions
-automatically. For example: <em>Entangled</em> — harmful status 2 —
-movement and actions requiring free limbs — ends when the net is cut or
-the target escapes. State fictional restrictions directly; a helpless
-body or inaccessible weapon isn’t shorthand for temporary Impede.</p>
+automatically. For example: <em>entangled −2</em> — personal status,
+tier 2 — movement and actions requiring free limbs — ends when the net
+is cut or the target escapes. State fictional restrictions directly; a
+helpless body or inaccessible weapon isn’t shorthand for temporary
+Impede.</p>
 <h4 id="disarming-and-denying-options">Disarming and Denying
 Options</h4>
 <p>Identify the disabled asset and explain how. Disabling one asset
@@ -4532,7 +4602,7 @@ limitation without an Advance. This does not add a tag or remove a
 Scar.</p>
 <h2 id="core-example-play">13. Example of Play</h2>
 <p><strong>Kade</strong>, a <em>Reckless Furcifer who Never Leaves
-Anyone Behind</em> (Mētis Edge 1), is creeping through a warehouse to
+Anyone Behind</em> (Mētis Edge 2), is creeping through a warehouse to
 free a captured friend. He has bought Effort Level 2 with an Advance;
 new characters start at Level 1 (<a
 href="#core-bonus-dice-effort">§2.4</a>, <a
@@ -4546,18 +4616,21 @@ that means advancing the 4-segment <em>Reach the Cell</em> clock; each
 segment costs 1 Power (Advance). The GM names the danger: a patrol could
 discover Kade’s route.</p></li>
 <li><p><strong>Roll:</strong> Stealth +3, <em>dim lighting</em> +2. The
-GM sets Hard 18, so Kade needs 13+ on the dice. His tags <em>quiet
-boots</em> and <em>knows this district</em> add nothing to the roll but
-supply <strong>2 Tag Power</strong> if he succeeds.</p></li>
-<li><p><strong>Effort, part 1:</strong> Kade spends 3 − 1 Edge = 2 Mētis
+GM sets Hard 18, so Kade needs 13+ on the dice. His gear tag <em>quiet
+boots</em> and his Furcifer tag <em>I Belong Where No One Looks</em> add
+nothing to the roll but supply <strong>2 Tag Power</strong> if he
+succeeds.</p></li>
+<li><p><strong>Effort, part 1:</strong> Kade spends 3 − 2 Edge = 1 Mētis
 for a bonus die. He rolls the Complication die and 2 ordinary action
 dice.</p></li>
 <li><p><strong>Result:</strong> the Complication die shows 9; the
 ordinary dice show 9 and 4. Retain 9 + 9 = 18, then add 5 for a total of
 23. That is 5 over Hard 18: 2 Power, plus 2 Tag Power. The retained dice
-match, so Critical Success adds 1 Power, for <strong>5
-Power</strong>.</p></li>
-<li><p><strong>Effort, part 2:</strong> Kade spends another 2 Mētis for
+match, so Critical Success adds 1 Power, for <strong>5 Power</strong>,
+and a flourish that fits what he buys: he moves so smoothly that not one
+floorboard creaks under him. The flourish adds no Effect of its
+own.</p></li>
+<li><p><strong>Effort, part 2:</strong> Kade spends another 1 Mētis for
 <strong>+1 Power → 6 Power</strong>.</p></li>
 <li><p><strong>Spend:</strong> Advance the <em>Reach the Cell</em> clock
 by 4 (4 Power), filling it: he reaches the cell unseen. Discover (1
@@ -4573,34 +4646,42 @@ failed goal.</p></li>
 and an ordinary 7, the total is still 23 and the Power is 4 (no match,
 so no critical). That is a Success with Complication. The GM names a
 concrete consequence from the named danger, with its severity, before
-Kade responds: say a minor one, a guard turns toward the sound. Kade can
-give the GM 1 Woe to cancel it, spend 1 surplus Power to reduce it to
-nothing (leaving the clock one segment short), Resist it, or accept
-it.</p></li>
+Kade responds: say a minor one, a guard turns toward the sound. Kade
+first chooses whether to give the GM 1 Woe to cancel it. If he doesn’t,
+all 4 Power stays reserved for the clock, so he has no surplus to
+mitigate with. He can then spend his second Effort (1 Mētis) for +1
+Power and use it to reduce the complication to nothing, Resist it once,
+or accept it (<a href="#core-doubles">§2.6</a>).</p></li>
 <li><p><strong>Later:</strong> the sergeant's dread patron, a bound
-spirit, lashes out with <em>terror −3</em>. Kade Resists with
-<strong>Pneuma</strong> (Edge 0), so 2d12: highest die 7 → cost 2
-Pneuma. The status drops to <em>terror −1</em>.</p></li>
-<li><p><strong>Compel:</strong> the GM compels <em>Reckless</em>: "You
-can't wait for backup; you go in now." Kade accepts and gains +1 Tychē
-Point. The complication has no severity: it can’t be bought off,
-mitigated or Resisted, and the GM gains no Woe for it.</p></li>
+spirit, lashes out with <em>terror −3</em> — personal status, tier 3 —
+facing or acting against the spirit — ends when the spirit’s influence
+ends. Kade Resists with <strong>Pneuma</strong> (Edge 0), so 2d12:
+highest die 7 → cost 2 Pneuma. The status drops to <em>terror
+−1</em>.</p></li>
+<li><p><strong>Compel:</strong> the GM compels <em>First Into
+Trouble</em>, one of Kade’s <em>Reckless</em> tags: "You can't wait for
+backup; you go in now." Kade accepts and gains +1 Tychē Point. The
+complication has no severity: it can’t be bought off, mitigated or
+Resisted, and the GM gains no Woe for it (<a
+href="#core-tyche-points">§4</a>).</p></li>
 </ul>
 <h3 id="core-scripted-conflict">13.1 A Scripted Conflict</h3>
 <p>Later, at the warehouse gate, Kade, Mira and Tarin confront two
 guards. This is a new scene: the earlier Truth and Condition don’t
-apply, and Kade’s <em>terror</em> was treated once the spirit’s
-influence ended (<a href="#core-treatment-healing">§6.6</a>). His
-spent Mētis and Pneuma stay spent. The PCs want to get their friend
-through the gate; the guards want to hold them until reinforcements
-arrive. The stakes are capture and nonlethal injury, not death.</p>
+apply, and Kade’s <em>terror −1</em> ended with the spirit’s influence,
+its recorded removal condition (<a
+href="#core-rest-recovery">§6.5</a>). His spent Mētis and Pneuma
+stay spent. The PCs want to get their friend through the gate; the
+guards want to hold them until reinforcements arrive. The stakes are
+capture and nonlethal injury, not death.</p>
 <p><strong>Setup.</strong> Mira leads with Fight +3 and Edge 1, the
 highest in that skill’s pool. Her setup dice are 7 and 8: 7 + 8 + 3 + 1
 = 19. Divide by 3 and round down to 6, then add +1 for each of her two
 eligible backers: <strong>starting Disposition 8</strong>. There are no
 other flat modifiers or Superiority. Backing supplies these points free,
 not extra Help dice (<a href="#core-setup">§10.2</a>).</p>
-<p>The guards” Grit 5 and 3 give their side <strong>8
+<p>The first guard is Established (Grit 5, Guard +1) and the second is
+Minor (Grit 3, Guard +0). Their Grit gives their side <strong>8
 Disposition</strong> without a setup roll. Record both starting totals:
 they cap Defend and set the compromise grade (<a
 href="#core-setup">§10.2</a>).</p>
@@ -4616,23 +4697,25 @@ guard and open a path. His Complication die shows 6 and his ordinary die
 7; with Stealth +3, his total is 16. The guard has Guard +1, so Kade’s
 target is Standard 15 + 1 = 16; no Situational Condition applies here.
 He meets it with the Complication die lower: Clean Success, for 1 Power,
-plus 1 Tag Power from <em>knows this district</em>, for <strong>2
-Power</strong>. He buys Gain Position and lets the last point become
-Weal.</p>
-<p>The guard’s Complication die shows 6 and its ordinary die 7. Its
+plus 1 Tag Power from <em>I Belong Where No One Looks</em>, for
+<strong>2 Power</strong>. He buys Gain Position and lets the last point
+become Weal.</p>
+<p>The first guard sidesteps along the wall to keep every way out of the
+yard in view. Its Complication die shows 6 and its ordinary die 7. Its
 Maneuver rating +2 gives 15 against Standard 15: Clean Success. With 1
 applicable flat Tag Power, it generates 2 Power. The GM spends 1 on
 Impede and 1 on Discover: which PC is covering the escape route? The
-answer identifies Tarin. Discover grants no additional modifier or
-script change.</p>
+answer identifies Tarin, but not what he’s scripted to do. Discover
+grants no additional modifier or script change.</p>
 <p>Neither Maneuver changes Disposition. Gain Position and Impede both
 wait for the PCs” next scripted action; neither applies to a Resistance
 roll in between.</p>
 <p><strong>Volley 2 — Attack versus Defend.</strong> Mira receives Gain
 Position’s bonus die. Her Complication die shows 6; the ordinary dice
 show 9 and 2. She retains 6 + 9, adds Fight +3, then subtracts 3 for
-Impede: <strong>total 15</strong>. The guard’s Complication die shows 4
-and its ordinary die 5; its Defend rating +4 gives 13.</p>
+Impede: <strong>total 15</strong>. The second guard’s Complication die
+shows 4 and its ordinary die 6; its Best rating, Defend +3, gives
+13.</p>
 <p>Mira wins by 2 with her Complication die lower: Clean Success, for 1
 Power for winning plus 1 Tag Power from her weapon’s +1 Attack tag,
 <strong>2 Power</strong>. She commits both to Attack, removing <strong>3
@@ -4683,6 +4766,56 @@ tier of a lasting injury before a healing interval removes another (<a
 href="#core-treatment-healing">§6.6</a>). A Taken Out character
 who is healed still needs explicit permission to rejoin an ongoing
 conflict (<a href="#core-being-taken-out">§6.4</a>).</p>
+<h3 id="core-example-four-outcomes">13.2 Four Outcomes of One Goal</h3>
+<p>Tarin, with Stealth +2 and the tag <em>quick hands</em> (Effort Level
+1), wants to copy a shipping ledger in a customs office before the clerk
+returns. The table agrees that means filling the 3-segment <em>Copy the
+Ledger</em> clock; each segment costs 1 Power (Advance). The GM names
+the danger: the clerk returns and spots him. The Difficulty is Standard
+15, so Tarin needs 13+ on the dice (15 − 2). No status or Situational
+Condition applies, and he buys no bonus dice. If he succeeds, <em>quick
+hands</em> supplies 1 Tag Power. Each case below is a separate roll of
+this same action.</p>
+<ul>
+<li><p><strong>1. Enough Power.</strong> The Complication die shows 4
+and the other die 12. Retain 4 + 12 = 16, then add Stealth +2 for a
+total of 18. That is 3 over Standard 15, and the lower Complication die
+makes it a Clean Success. Power: 1 base + 1 for the full 3 points + 1
+Tag Power = <strong>3 Power</strong>. Tarin buys Advance for 3 segments
+(3 Power). The clock fills, so he has the agreed goal. No Power is left,
+so no Weal.</p></li>
+<li><p><strong>2. Not enough Power.</strong> The Complication die shows
+3 and the other die 11. Retain 3 + 11 = 14, plus 2 for a total of 16.
+That is 1 over, which adds no Power, and the lower Complication die
+makes it a Clean Success. Power: 1 base + 1 Tag Power = <strong>2
+Power</strong>. Tarin buys Advance for 2 segments (2 Power): the clock
+stands at 2 of 3, and he has copied only part of the ledger. The roll
+succeeded, but the agreed goal needed 3 segments, so it isn’t achieved.
+He could have spent Effort for +1 Power after success (3 points from the
+relevant pool, minus its Edge) to fill the clock; he doesn’t.</p></li>
+<li><p><strong>3. Complication.</strong> The Complication die shows 9
+and the other die 7. Retain 9 + 7 = 16, plus 2 for a total of 18: the
+same 3 Power as case 1, but the higher Complication die makes it a
+Success with Complication. The GM names a minor consequence from the
+named danger: the clerk returns early and notices someone at the desk,
+and starts asking questions around the office. Tarin chooses first
+whether to buy it off, and declines the 1 Woe buyoff. He keeps all 3
+Power for Advance, the Effect agreed before the roll, so he has no
+surplus. He could now spend Effort for +1 Power (3 points from the
+relevant pool, minus its Edge) and use it to mitigate the minor
+complication to nothing, or Resist it once. He accepts it instead. The
+clock is full and the ledger is copied: the complication can’t empty a
+purchased Effect. Accepting it grants no Woe.</p></li>
+<li><p><strong>4. Failure with a Benefit.</strong> The Complication die
+shows 3 and the other die 8. Retain 3 + 8 = 11, plus 2 for a total of
+13, below Standard 15. The roll fails, and the lower Complication die
+makes it a Failure with a Benefit. It generates no Power, including Tag
+Power, and Effort can’t buy Power after a failure, so the clock stays at
+0 of 3. The GM names a useful opening: the ledger drawer is locked, but
+the clerk’s key ring hangs by the door. That doesn’t copy any of the
+ledger, and it grants no free key, Weal or bonus. If Tarin acts on it,
+that is a new action under normal rules.</p></li>
+</ul>
 <div class="rb-art-note">
 <p><strong>Art placeholder</strong><br />
 Players around a kitchen table mid-game: dice, tokens and a half-filled
