@@ -50,7 +50,7 @@ tr:nth-child(even) { background: var(--tint); }
 pre { overflow-x: auto; padding: 1rem; background: var(--tint); }
 code { font-size: .85em; }
 .site-footer { max-width: 58rem; margin: 2rem auto; padding: 0 1.5rem; text-align: center; color: var(--ash); font: .85rem/1.6 var(--display-font); }
-/* Core rulebook web edition (rules/core/, generated from 2d12GameSystem) */
+/* Core rulebook web edition (rules/core/, generated from SyntycheSRD) */
 .rulebook h2 { scroll-margin-top: 1rem; }
 .rulebook h4 { color: var(--navy); font: italic 700 1.1rem var(--body-font); }
 .rulebook table { font-size: .95rem; margin: 1.2rem 0; }
