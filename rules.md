@@ -4,7 +4,7 @@ permalink: /rules/
 ---
 ## Current manuscripts
 
-- [Syntyche core rulebook PDF](https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf)
+- [Syntyche core rulebook PDF (A4 print edition)](https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf)
 - [Character sheet PDF](https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/generic-character-sheet.pdf)
 
 These links point to the current files in the Syntyche SRD repository. Syntyche (SIN-tih-kee) was formerly called The 2d12 System.
