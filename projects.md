@@ -2,13 +2,13 @@
 title: Projects
 permalink: /projects/
 ---
-## The 2d12 System
+## Syntyche
 
-Explore the core rules and current development material in the [game system repository](https://github.com/SkroxiousDM/2d12GameSystem).
+Syntyche (SIN-tih-kee), formerly The 2d12 System, is a 2d12 roleplaying system. Explore the core rules and current development material in the [Syntyche SRD repository](https://github.com/SkroxiousDM/SyntycheSRD).
 
 ## Testament of Dust
 
-A setting project for the 2d12 System. See the [rules and downloads page]({{ '/rules/' | relative_url }}) for the current manuscript links.
+A setting project for Syntyche. Download links will be added when the setting book is published.
 
 ## Aetas Obscura
 
