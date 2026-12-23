@@ -22,6 +22,7 @@ Expected production URL: https://skroxiousdm.com/
 - campaign/index.md: campaign archive entry points.
 - _layouts/default.html: shared accessible HTML layout and navigation.
 - assets/css/rpg.css: manuscript-inspired palette and responsive styling.
+- assets/fonts/: Cinzel and EB Garamond web fonts with their licences.
 - _config.yml: site metadata, custom-domain URL, exclusions and defaults.
 - .github/workflows/ci.yml: Jekyll build and Pages deployment.
 
@@ -31,7 +32,7 @@ The old mkdocs.yml, root ci.yml and all campaign sources remain unchanged for ar
 
 ## Manuscript reference
 
-The visual reference is SkroxiousDM/SyntycheSRD, docs/2d12System/common.typ: charcoal #1c1f24, paper #fcfbf8, navy #2d4a66, steel blue #3f6a8f and pewter #8d99a6. Typography prefers EB Garamond and Source Sans 3 when installed, with local system fallbacks. Font files and external font services are not bundled or loaded.
+The visual reference is SkroxiousDM/SyntycheSRD, docs/2d12System/common.typ: charcoal #1c1f24, paper #fcfbf8, navy #2d4a66, steel blue #3f6a8f and pewter #8d99a6. Titles, headings, table headings and the site name use Cinzel. Body text, menus and contents lists use EB Garamond. Both fonts are bundled in assets/fonts/ as WOFF2 files, cut down to the characters the site needs, under the SIL Open Font License (see the OFL.txt files there). No external font service is loaded. The symbols ★ and ◈ are not in either font and use a system fallback.
 
 ## Campaign archive
 
