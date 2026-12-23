@@ -4,17 +4,18 @@ permalink: /rules/
 ---
 ## Current manuscripts
 
-- [The 2d12 System core rulebook PDF](https://github.com/SkroxiousDM/2d12GameSystem/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf)
-- [Testament of Dust setting PDF](https://github.com/SkroxiousDM/2d12GameSystem/blob/main/pdf/testament-of-dust-v2-setting-book.pdf)
-- [Character sheet PDF](https://github.com/SkroxiousDM/2d12GameSystem/blob/main/pdf/2d12-character-sheet-v2.pdf)
+- [Syntyche core rulebook PDF](https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/the-2d12-system-v2-core-rulebook.pdf)
+- [Character sheet PDF](https://github.com/SkroxiousDM/SyntycheSRD/blob/main/pdf/generic-character-sheet.pdf)
 
-These links point to the existing manuscript files in the game system repository.
+These links point to the current files in the Syntyche SRD repository. Syntyche (SIN-tih-kee) was formerly called The 2d12 System.
+
+The Testament of Dust setting book isn't available to download right now.
 
 ## Online rules
 
-- [The 2d12 System core rulebook]({{ '/rules/core/' | relative_url }}): the full core rulebook, one page per chapter.
+- [Syntyche core rulebook]({{ '/rules/core/' | relative_url }}): the full core rulebook, one page per chapter.
 
-The web edition is generated from the Typst manuscript in the game system repository. The PDF remains the reference layout.
+The web edition is generated from the Typst manuscript in the Syntyche SRD repository. The PDF remains the reference layout.
 
 ## Published editions
 
