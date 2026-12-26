@@ -34,8 +34,7 @@ Roll 2d12 + Skill + Modifiers vs. Difficulty.</p>
 <li><a href="#core-conflict-system">10. Conflict System</a></li>
 <li><a href="#core-playbooks">11. Playbooks</a></li>
 <li><a href="#core-advancement">12. Advancement</a></li>
-<li><a href="#core-example-play">13. Example of Play</a></li>
-<li><a href="#core-design-notes">14. Design Notes — What Was Kept, Changed, Cut</a></li>
+<li><a href="#core-design-notes">13. Design Notes — What Was Kept, Changed, Cut</a></li>
 </ul>
 </nav>
 {% raw %}
@@ -77,7 +76,7 @@ Resistance</p></td>
 </tbody>
 </table>
 <p>Where each idea comes from: <a
-href="#core-design-notes">§14</a>.</p>
+href="#core-design-notes">§13</a>.</p>
 <ol start="2">
 <li><p><strong>One roll, many outputs.</strong> A single 2d12 roll tells
 you whether you succeed, how well (Power), and whether something twists
@@ -1008,7 +1007,8 @@ stress tracks.</p></li>
 </table>
 <p>The playbook’s anchor skill must sit at +3 or +4. The pyramid rule
 (each tier must have at least as many skills as the tier above it) still
-applies when you advance.</p>
+applies when you advance. An Advance can also add a new skill at +1 (<a
+href="#core-spending-xp">§12.2</a>).</p>
 <p><strong>Generic skill list by default pool:</strong></p>
 <table>
 <thead>
@@ -1472,9 +1472,9 @@ href="#core-reviewing-beliefs-instincts">§12.3</a>). An Other
 Belief never grants control over another PC.</p>
 <h3 id="core-refresh">4.1 Refresh</h3>
 <ul>
-<li><p><strong>Base Refresh is 3.</strong> At the start of each session,
-your Tychē Points reset to your Refresh (if you have more, keep them, up
-to the cap).</p></li>
+<li><p><strong>Refresh starts at 3 and is never higher.</strong> At the
+start of each session, your Tychē Points reset to your Refresh (if you
+have more, keep them, up to the cap).</p></li>
 <li><p><strong>Tychē ceiling.</strong> You can hold at most
 <strong>Refresh + 3</strong> Tychē Points. Any you would gain above the
 cap are lost.</p></li>
@@ -1485,9 +1485,9 @@ href="#core-starting-resources">§3.6</a>).</p></li>
 while attuned, not merely while carried.</p></li>
 <li><p><strong>Minimum Refresh is 1.</strong> Purchases can’t take
 Refresh below 1. Your current Tychē Points can still drop to 0.</p></li>
-<li><p>The advancement option “+1 Refresh” (<a
-href="#core-advancement">§12</a>) lets you buy Refresh back, up to
-the Refresh cap (<a href="#core-spending-xp">§12.2</a>).</p></li>
+<li><p><strong>Buying Refresh back.</strong> An Advance can buy back 1
+Refresh you spent on an ability (<a
+href="#core-spending-xp">§12.2</a>).</p></li>
 </ul>
 <p>Refresh happens only at the start of a session, not at a new scene,
 exchange, Inquiry phase or downtime stay. It restores Tychē Points only;
@@ -1583,9 +1583,9 @@ have limits (<a href="#core-treatment-healing">§6.6</a>)</p></td>
 <td><p>Ask the GM one question; you get a true, useful answer</p></td>
 </tr>
 <tr>
-<td><p><strong>Advance</strong></p></td>
+<td><p><strong>Tick</strong></p></td>
 <td><p>1 per segment</p></td>
-<td><p>Tick a <strong>progress clock</strong> (<a
+<td><p>Fill in a <strong>progress clock</strong> (<a
 href="#core-progress-clocks">§7</a>)</p></td>
 </tr>
 <tr>
@@ -2790,8 +2790,8 @@ says so.</p>
 (epic). Specific rules may prescribe other sizes, such as the 16-segment
 Region Truth clock (Module C.6) or the 3-segment <em>Dying</em> clock
 (<a href="#core-dying-stabilisation">§6.7</a>).</p></li>
-<li><p><strong>Player clocks</strong> tick with the
-<strong>Advance</strong> effect (1 Power = 1 segment).</p></li>
+<li><p><strong>Player clocks</strong> fill with the
+<strong>Tick</strong> effect (1 Power = 1 segment).</p></li>
 <li><p><strong>Danger clocks</strong> tick when the GM spends Woe (1 Woe
 = 1 segment) or when an established failure consequence or explicit
 procedure advances them.</p></li>
@@ -3787,7 +3787,7 @@ default permission.</p></td>
 remote investigation.</p></td>
 </tr>
 <tr>
-<td><p>Advance</p></td>
+<td><p>Tick</p></td>
 <td><p>Attack or Maneuver</p></td>
 <td><p>1 Power per segment; repeatable</p></td>
 <td><p>A separate established clock genuinely advanced by the action,
@@ -3815,7 +3815,7 @@ permission. An exception grants only its named purchase, trigger, cost,
 frequency and scope; a procedure replacing ordinary Maneuver effects
 retains that restriction. Each ability that grants an exception states
 its own limits.</p>
-<p><strong>Objective and script limits.</strong> Advance can’t
+<p><strong>Objective and script limits.</strong> Tick can’t
 automatically convert segments into Disposition loss or bypass a
 still-disputed objective. If clock completion would settle the conflict,
 establish that relationship before scripting.</p>
@@ -4414,7 +4414,7 @@ explicit harm and area effects use their own procedures (<a
 href="#core-area-effects">§10.17</a>).</p></li>
 <li><p><strong>Clocks and Disposition</strong> are separate tracks.
 Don’t convert loss, healing or clock segments between them without an
-explicit rule. Advance is available only to actions <a
+explicit rule. Tick is available only to actions <a
 href="#core-actions-effects">§10.7</a> permits.</p></li>
 <li><p><strong>Complications,</strong> from outcomes, the Risk die or a
 GM Woe spend (<a href="#core-woe">§9.2</a>), stay within the
@@ -4542,7 +4542,8 @@ campaign arc. (Playtest Value)</p>
 <li><p>Did you hit your <strong>playbook XP trigger</strong>? (1, or 2
 in a scene with lethal stakes or a listed Danger, <a
 href="#core-dangers-conflicts">§8.5</a>)</p></li>
-<li><p>Did you <strong>accomplish your Goal</strong>? (+2)</p></li>
+<li><p>Did you <strong>accomplish your Goal</strong>? (1, or 2 in a
+scene with lethal stakes or a listed Danger)</p></li>
 <li><p>Did one or more of your <strong>World, Other, or Self
 Beliefs</strong> drive a meaningful decision?</p></li>
 <li><p>Did your <strong>Instinct</strong> get you into trouble or save
@@ -4557,42 +4558,157 @@ rewriting it does not.</p>
 <p><strong>MVP vote:</strong> the table votes on one standout moment
 each session; that player gets +1 Tychē Point at the next session (above
 Refresh, within the cap).</p>
-<h3 id="core-spending-xp">12.2 Spending XP (every 6 XP = 1 Advance)</h3>
+<h3 id="core-spending-xp">12.2 Spending XP (6 XP = 1 Advance)</h3>
+<p>An <strong>Advance</strong> is one permanent improvement. After you
+earn XP at the end of a session:</p>
+<ol>
+<li><p>Spend 6 XP to take 1 Advance, or save your XP. There’s no limit
+on how much you can save.</p></li>
+<li><p>Choose one option from the table that you qualify for, and pay
+any extra cost.</p></li>
+<li><p>Add 1 to your count of Advances taken.</p></li>
+</ol>
+<p>If you still have 6 XP, you can take another.</p>
+<p><strong>When an option opens.</strong> “3rd” means that your 3rd
+Advance, or any later one, can buy it. Count Advances you have taken,
+not XP you have saved. Reaching the number doesn’t give you the option;
+you still spend the Advance on it.</p>
+<table>
+<thead>
+<tr>
+<th><p>Option</p></th>
+<th><p>What you gain</p></th>
+<th><p>Opens at</p></th>
+<th><p>Extra cost</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Skill</strong></p></td>
+<td><p>+1 to a skill you have, or a new skill at +1. Follow the pyramid
+rule (<a href="#core-skill-pyramid">§3.3</a>).</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Specialisation</strong></p></td>
+<td><p>A new Specialisation in a rated skill (<a
+href="#core-skill-pyramid">§3.3</a>).</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Pool</strong></p></td>
+<td><p>+3 to one pool’s maximum.</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Edge</strong></p></td>
+<td><p>+1 Edge in one pool, to a maximum of 3.</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Identity tag</strong></p></td>
+<td><p>A new tag, or a rewrite that broadens a tag’s useful
+scope.</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Quick Recovery</strong></p></td>
+<td><p>Recover 1 more point on every recovery roll. The fourth rest’s
+full recovery doesn’t change (<a
+href="#core-rest-recovery">§6.5</a>). Once only.</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Refresh</strong></p></td>
+<td><p>Buy back 1 Refresh you spent on an ability, to a maximum Refresh
+of 3.</p></td>
+<td><p>Any</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Playbook ability</strong></p></td>
+<td><p>A special ability from your playbook.</p></td>
+<td><p>Any</p></td>
+<td><p>★: 1 Refresh</p></td>
+</tr>
+<tr>
+<td><p><strong>Focus ability, Tier 2</strong></p></td>
+<td><p>One of the tier’s two options (Generic Focuses <a
+href="../generic-focuses/#foc-what-focus-gives-you">§1.1</a>).</p></td>
+<td><p>3rd</p></td>
+<td><p>★: 1 Refresh</p></td>
+</tr>
+<tr>
+<td><p><strong>Focus ability, Tier 3</strong></p></td>
+<td><p>One of the tier’s two options.</p></td>
+<td><p>6th</p></td>
+<td><p>★: 1 Refresh</p></td>
+</tr>
+<tr>
+<td><p><strong>Effort Level 2</strong></p></td>
+<td><p>Raise your Effort Level from 1 to 2 (<a
+href="#core-bonus-dice-effort">§2.4</a>).</p></td>
+<td><p>3rd</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Effort Level 3</strong></p></td>
+<td><p>Raise your Effort Level from 2 to 3.</p></td>
+<td><p>9th</p></td>
+<td><p>—</p></td>
+</tr>
+<tr>
+<td><p><strong>Veteran ability</strong></p></td>
+<td><p>An ability from another playbook (Generic Playbooks <a
+href="../generic-playbooks/#pb-ability-notation">§1.2</a>).</p></td>
+<td><p>6th</p></td>
+<td><p>1 Refresh (★: 2)</p></td>
+</tr>
+<tr>
+<td><p><strong>Capstone</strong></p></td>
+<td><p>Your playbook’s ◆ ability. You need at least 4 abilities from
+that playbook. One per character.</p></td>
+<td><p>12th</p></td>
+<td><p>—</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>New skills.</strong> A new skill always starts at +1. New
+characters have one skill at +4, two at +3, three at +2 and four at +1,
+so your first skill Advance must add a new skill: raising any other
+would break the pyramid.</p>
+<p><strong>Focus choices.</strong> You can take a tier’s other option
+later as another Advance.</p>
+<p><strong>Refresh.</strong> Refresh is never above 3, and a purchase
+can’t take it below 1 (<a href="#core-refresh">§4.1</a>). You can
+buy back Refresh spent on ★ abilities, veteran abilities and the extra
+abilities you bought at creation. You can’t buy back the Refresh an
+attuned artifact holds; it returns when the attunement ends.</p>
+<div class="rb-sidebar">
+<p><strong>Tarin takes an Advance</strong><br />
+Tarin has 3 XP saved. At the end of the session the table asks the five
+questions:</p>
 <ul>
-<li><p>+1 to a skill (following the pyramid rule)</p></li>
-<li><p>+3 to one pool, or +1 Edge (max 3 Edge per pool)</p></li>
-<li><p>A new playbook special ability (★ costs 1 Refresh; veteran costs
-below)</p></li>
-<li><p>A new tag, or a rewrite that broadens an existing tag’s useful
-scope</p></li>
-<li><p>A new Specialisation in a rated skill (<a
-href="#core-skill-pyramid">§3.3</a>)</p></li>
-<li><p><strong>+1 Refresh</strong> (buys back Refresh spent on abilities
-or artifacts), up to the <strong>Refresh cap</strong> of 3 + 1 per 3
-Advances</p></li>
-<li><p>A higher-tier Focus ability: Tier 2 after 3 Advances; Tier 3
-after 6 Advances. Taking the ability costs an Advance; reaching the
-threshold does not grant it automatically (Generic Focuses <a
-href="../generic-focuses/#foc-what-focus-gives-you">§1.1</a>).</p></li>
-<li><p><strong>+1 Effort Level</strong> (to Level 2 after 3 Advances;
-Level 3 after 9 Advances)</p></li>
-<li><p><strong>Quick Recovery</strong> (once only): recover 1 additional
-point on every recovery roll. It doesn’t change the fourth rest’s full
-recovery (<a href="#core-rest-recovery">§6.5</a>).</p></li>
+<li><p>Playbook trigger? No.</p></li>
+<li><p>Goal? Yes: he left with the copy of the ledger, and nothing
+lethal was at stake. 1 XP.</p></li>
+<li><p>A Belief? Yes: he opened a way out for a friend. 1 XP.</p></li>
+<li><p>His Instinct? Yes: he found the way out first, and it saved the
+day. 1 XP.</p></li>
+<li><p>A compelled tag? Yes: he pocketed the seal ring, and it caught up
+with him. 1 XP.</p></li>
 </ul>
-<p><strong>Focus choices.</strong> Tier 1 is gained at creation. At
-Tiers 2 and 3, choose one of the tier’s two options when buying that
-ability. Once eligible for the tier, its unchosen option can be taken
-later as a normal Advance. A ★ option also costs 1 Refresh.</p>
-<p><strong>Veteran abilities.</strong> After 6 Advances, you may take an
-ability from another playbook as an Advance. It costs 1 Refresh plus any
-★ cost, so a veteran ★ costs 2 Refresh (Generic Playbooks <a
-href="../generic-playbooks/#pb-ability-notation">§1.2</a>).</p>
-<p><strong>Capstones.</strong> A capstone unlocks after 12 Advances if
-you have at least 4 abilities from that playbook. Take it as an Advance;
-it costs no Refresh, and a character can have only one.</p>
-<p><strong>Refresh limits.</strong> Purchases can’t take Refresh below 1
-(<a href="#core-refresh">§4.1</a>) or above the Refresh cap.</p>
+<p>He now has 7 XP. He spends 6 on his 1st Advance and saves 1. He wants
+Lore +2, but that would leave four skills at +2 and only three at +1. He
+adds <em>Craft +1</em> instead. With five skills at +1, his next Advance
+can raise Lore.</p>
+</div>
 <h3 id="core-reviewing-beliefs-instincts">12.3 Reviewing Beliefs and
 Instincts</h3>
 <p>Review the relevance of your Beliefs at session end. Ask:</p>
@@ -4612,8 +4728,6 @@ your Beliefs to reflect development in play.</p>
 still matter.</p></li>
 <li><p><strong>Revise:</strong> update a fulfilled or obsolete action
 clause while keeping the underlying conviction.</p></li>
-</ul>
-<ul>
 <li><p><strong>Replace:</strong> write a new Belief when experience
 changes your outlook or the former commitment no longer belongs in the
 campaign.</p></li>
@@ -4641,227 +4755,7 @@ Scar.</p>
 <p><img loading="lazy" src="../art/64-core_rules-rewriting_identity_tags.jpg"
 alt="A traveller at a crossroads, setting down an old mask and walking on." /></p>
 </div>
-<h2 id="core-example-play">13. Example of Play</h2>
-<p><strong>Kade</strong>, a <em>Reckless Furcifer who Never Leaves
-Anyone Behind</em> (Mētis Edge 2), is creeping through a warehouse to
-free a captured friend. He has bought Effort Level 2 with an Advance;
-new characters start at Level 1 (<a
-href="#core-bonus-dice-effort">§2.4</a>, <a
-href="#core-spending-xp">§12.2</a>). The scene has <em>dim
-lighting</em> — Situational Condition 2 — helps hiding in the shadows,
-hinders reading and aiming — ends when the lamps are lit or the scene
-ends, and the Truth <em>Patrolling Guards</em>.</p>
-<ul>
-<li><p><strong>Goal:</strong> reach the cell unseen. The table agrees
-that means advancing the 4-segment <em>Reach the Cell</em> clock; each
-segment costs 1 Power (Advance). The GM names the danger: a patrol could
-discover Kade’s route.</p></li>
-<li><p><strong>Roll:</strong> Stealth +3, <em>dim lighting</em> +2. The
-GM sets Hard 18, so Kade needs 13+ on the dice. His gear tag <em>quiet
-boots</em> and his Furcifer tag <em>I Belong Where No One Looks</em> add
-nothing to the roll but supply <strong>2 Tag Power</strong> if he
-succeeds.</p></li>
-<li><p><strong>Effort, part 1:</strong> Kade spends 3 − 2 Edge = 1 Mētis
-for a bonus die. He rolls the Complication die and 2 ordinary action
-dice.</p></li>
-<li><p><strong>Result:</strong> the Complication die shows 9; the
-ordinary dice show 9 and 4. Retain 9 + 9 = 18, then add 5 for a total of
-23. That is 5 over Hard 18: 2 Power, plus 2 Tag Power. The retained dice
-match, so Critical Success adds 1 Power, for <strong>5 Power</strong>,
-and a flourish that fits what he buys: he moves so smoothly that not one
-floorboard creaks under him. The flourish adds no Effect of its
-own.</p></li>
-<li><p><strong>Effort, part 2:</strong> Kade spends another 1 Mētis for
-<strong>+1 Power → 6 Power</strong>.</p></li>
-<li><p><strong>Spend:</strong> Advance the <em>Reach the Cell</em> clock
-by 4 (4 Power), filling it: he reaches the cell unseen. Discover (1
-Power): “Where is the key?” — “On the sergeant’s belt.” 1 Power left →
-<strong>+1 Weal</strong>.</p></li>
-<li><p><strong>On failure:</strong> a total below Hard 18 would fail and
-generate no Power, including Tag Power. Kade could not use ordinary
-post-success Effort to buy Power. His retained faces would determine
-Failure with a Benefit, Failure with Complication or Critical Failure;
-reducing a complication would not fill the clock or accomplish the
-failed goal.</p></li>
-<li><p><strong>If the Complication die had been higher:</strong> with 11
-and an ordinary 7, the total is still 23 and the Power is 4 (no match,
-so no critical). That is a Success with Complication. The GM names a
-concrete consequence from the named danger, with its severity, before
-Kade responds: say a minor one, a guard turns toward the sound. Kade
-first chooses whether to give the GM 1 Woe to cancel it. If he doesn’t,
-all 4 Power stays reserved for the clock, so he has no surplus to
-mitigate with. He can then spend his second Effort (1 Mētis) for +1
-Power and use it to reduce the complication to nothing, Resist it once,
-or accept it (<a href="#core-doubles">§2.6</a>).</p></li>
-<li><p><strong>Later:</strong> the sergeant’s dread patron, a bound
-spirit, lashes out with <em>terror −3</em> — personal status, tier 3 —
-facing or acting against the spirit — ends when the spirit’s influence
-ends. Kade Resists with <strong>Pneuma</strong> (Edge 0), so 2d12:
-highest die 7 → cost 2 Pneuma. The status drops to <em>terror
-−1</em>.</p></li>
-<li><p><strong>Compel:</strong> the GM compels <em>First Into
-Trouble</em>, one of Kade’s <em>Reckless</em> tags: “You can’t wait for
-backup; you go in now.” Kade accepts and gains +1 Tychē Point. The
-complication has no severity: it can’t be bought off, mitigated or
-Resisted, and the GM gains no Woe for it (<a
-href="#core-tyche-points">§4</a>).</p></li>
-</ul>
-<h3 id="core-scripted-conflict">13.1 A Scripted Conflict</h3>
-<p>Later, at the warehouse gate, Kade, Mira and Tarin confront two
-guards. This is a new scene: the earlier Truth and Condition don’t
-apply, and Kade’s <em>terror −1</em> ended with the spirit’s influence,
-its recorded removal condition (<a
-href="#core-rest-recovery">§6.5</a>). His spent Mētis and Pneuma
-stay spent. The PCs want to get their friend through the gate; the
-guards want to hold them until reinforcements arrive. The stakes are
-capture and nonlethal injury, not death.</p>
-<p><strong>Setup.</strong> Mira leads with Fight +3 and Edge 1, the
-highest in that skill’s pool. Her setup dice are 7 and 8: 7 + 8 + 3 + 1
-= 19. Divide by 3 and round down to 6, then add +1 for each of her two
-eligible backers: <strong>starting Disposition 8</strong>. There are no
-other flat modifiers or Superiority. Backing supplies these points free,
-not extra Help dice (<a href="#core-setup">§10.2</a>).</p>
-<p>The first guard is Established (Grit 5, Guard +1) and the second is
-Minor (Grit 3, Guard +0). Their Grit gives their side <strong>8
-Disposition</strong> without a setup roll. Record both starting totals:
-they cap Defend and set the compromise grade (<a
-href="#core-setup">§10.2</a>).</p>
-<p><strong>Commit the exchange.</strong> Before the first reveal, the
-PCs script Kade on Maneuver, Mira on Attack and Tarin on Defend. The
-guards script the first guard on Maneuver, the second on Defend and the
-first again on Feint. That’s legal: both guards act in the first round,
-and the second guard acts between the first guard’s turns (<a
-href="#core-scripting-volleys">§10.5</a>).</p>
-<p><strong>Volley 1 — Maneuver versus Maneuver.</strong> Both actions
-resolve independently. Kade uses Stealth +3 to slip around the first
-guard and open a path. His Complication die shows 6 and his ordinary die
-7; with Stealth +3, his total is 16. The guard has Guard +1, so Kade’s
-target is Standard 15 + 1 = 16; no Situational Condition applies here.
-He meets it with the Complication die lower: Clean Success, for 1 Power,
-plus 1 Tag Power from <em>I Belong Where No One Looks</em>, for
-<strong>2 Power</strong>. He buys Gain Position and lets the last point
-become Weal.</p>
-<p>The first guard sidesteps along the wall to keep every way out of the
-yard in view. Its Complication die shows 6 and its ordinary die 7. Its
-Maneuver rating +2 gives 15 against Standard 15: Clean Success. With 1
-applicable flat Tag Power, it generates 2 Power. The GM spends 1 on
-Impede and 1 on Discover: which PC is covering the escape route? The
-answer identifies Tarin, but not what he’s scripted to do. Discover
-grants no additional modifier or script change.</p>
-<p>Neither Maneuver changes Disposition. Gain Position and Impede both
-wait for the PCs’ next scripted action; neither applies to a Resistance
-roll in between.</p>
-<p><strong>Volley 2 — Attack versus Defend.</strong> Mira receives Gain
-Position’s bonus die. Her Complication die shows 6; the ordinary dice
-show 9 and 2. She retains 6 + 9, adds Fight +3, then subtracts 3 for
-Impede: <strong>total 15</strong>. The second guard’s Complication die
-shows 4 and its ordinary die 6; its Best rating, Defend +3, gives
-13.</p>
-<p>Mira wins by 2 with her Complication die lower: Clean Success, for 1
-Power for winning plus 1 Tag Power from her weapon’s +1 Attack tag,
-<strong>2 Power</strong>. She commits both to Attack, removing <strong>3
-shared Disposition</strong> (2 Power + 1), and the guards fall from 8 to
-5. Their losing Defend restores nothing, and no individual guard is hurt
-or removed by the loss. The guard’s lower Complication die gives Failure
-with a Benefit: it notices a barred service wicket beside the gate,
-another possible route to block or use later. The opening grants no free
-action, modifier or script change. Both pending Maneuver benefits are
-now spent (<a href="#core-actions-effects">§10.7</a>).</p>
-<p><strong>Volley 3 — Defend versus Feint.</strong> Tarin’s Defend is
-trumped: no action or Risk roll, Power or comparison-based outcome, and
-no Disposition restored. The first guard’s Feint rolls independently:
-Complication die 5 + ordinary die 8 + Feint rating 2 = 15 against
-Standard 15. Clean Success generates 1 base Power + 1 applicable flat
-Tag Power = 2 Power, committed to remove 3 PC Disposition. Neither the
-trump nor the losing Defend in volley 2 generates automatic failure
-Woe.</p>
-<p>Before applying that loss, Tarin accepts a new lasting <em>sprained
-shoulder −3</em>, describing how he holds the gate open while the others
-push through. The injury follows from the action and preserves the
-side’s position. A tier-3 injury cancels 2 incoming loss, so the PCs
-lose only 1 Disposition, falling from 8 to <strong>7</strong>. Tarin
-marks his once-per-conflict injury trade used; at most one participant
-could trade against this Feint (<a
-href="#core-accepting-injury">§10.12</a>).</p>
-<p>The injury is a protected payment: armour, Resistance, redirection
-and incidental clearing can’t touch it, and later healing doesn’t refund
-the trade (<a
-href="#core-costs-failures-complications">§10.8</a>). Below tier
-6, it doesn’t take him out.</p>
-<p><strong>Continue or settle.</strong> After the exchange, the PCs have
-7 Disposition and the guards 5, so neither side has won. Rotation
-carries on into the next exchange: Tarin acted last, so he can’t take
-its first volley. A brief pause doesn’t refresh Disposition or Tarin’s
-injury trade.</p>
-<p>Suppose the PCs later win with <strong>4 of their starting 8
-Disposition</strong> left. They lost exactly half, so the compromise is
-<strong>Significant</strong>. That calls for one outcome-first package,
-not an automatic tier-3 injury, and Tarin’s existing injury can be
-credited once against it. The PCs achieve their stated intent, not
-permission to seize unrelated property or kill the guards (<a
-href="#core-defeat-mutual-defeat-concession">§10.13</a>–<a
-href="#core-compromise">10.14</a>).</p>
-<p><strong>Afterward.</strong> Fresh Disposition in a new conflict won’t
-refill pools or heal Tarin’s shoulder. Treatment removes at most one
-tier of a lasting injury before a healing interval removes another (<a
-href="#core-treatment-healing">§6.6</a>). A Taken Out character
-who is healed still needs explicit permission to rejoin an ongoing
-conflict (<a href="#core-being-taken-out">§6.4</a>).</p>
-<h3 id="core-example-four-outcomes">13.2 Four Outcomes of One Goal</h3>
-<p>Tarin, with Stealth +2 and the tag <em>My Hands Have a Mind of Their
-Own</em> (Effort Level 1), wants to copy a shipping ledger in a customs
-office before the clerk returns. The table agrees that means filling the
-3-segment <em>Copy the Ledger</em> clock; each segment costs 1 Power
-(Advance). The GM names the danger: the clerk returns and spots him. The
-Difficulty is Standard 15, so Tarin needs 13+ on the dice (15 − 2). No
-status or Situational Condition applies, and he buys no bonus dice. If
-he succeeds, <em>My Hands Have a Mind of Their Own</em> supplies 1 Tag
-Power. Each case below is a separate roll of this same action.</p>
-<ul>
-<li><p><strong>1. Enough Power.</strong> The Complication die shows 4
-and the other die 12. Retain 4 + 12 = 16, then add Stealth +2 for a
-total of 18. That is 3 over Standard 15, and the lower Complication die
-makes it a Clean Success. Power: 1 base + 1 for the full 3 points + 1
-Tag Power = <strong>3 Power</strong>. Tarin buys Advance for 3 segments
-(3 Power). The clock fills, so he has the agreed goal. No Power is left,
-so no Weal.</p></li>
-<li><p><strong>2. Not enough Power.</strong> The Complication die shows
-3 and the other die 11. Retain 3 + 11 = 14, plus 2 for a total of 16.
-That is 1 over, which adds no Power, and the lower Complication die
-makes it a Clean Success. Power: 1 base + 1 Tag Power = <strong>2
-Power</strong>. Tarin buys Advance for 2 segments (2 Power): the clock
-stands at 2 of 3, and he has copied only part of the ledger. The roll
-succeeded, but the agreed goal needed 3 segments, so it isn’t achieved.
-He could have spent Effort for +1 Power after success (3 points from the
-relevant pool, minus its Edge) to fill the clock; he doesn’t.</p></li>
-<li><p><strong>3. Complication.</strong> The Complication die shows 9
-and the other die 7. Retain 9 + 7 = 16, plus 2 for a total of 18: the
-same 3 Power as case 1, but the higher Complication die makes it a
-Success with Complication. The GM names a minor consequence from the
-named danger: the clerk returns early and notices someone at the desk,
-and starts asking questions around the office. Tarin chooses first
-whether to buy it off, and declines the 1 Woe buyoff. He keeps all 3
-Power for Advance, the Effect agreed before the roll, so he has no
-surplus. He could now spend Effort for +1 Power (3 points from the
-relevant pool, minus its Edge) and use it to mitigate the minor
-complication to nothing, or Resist it once. He accepts it instead. The
-clock is full and the ledger is copied: the complication can’t empty a
-purchased Effect. Accepting it grants no Woe.</p></li>
-<li><p><strong>4. Failure with a Benefit.</strong> The Complication die
-shows 3 and the other die 8. Retain 3 + 8 = 11, plus 2 for a total of
-13, below Standard 15. The roll fails, and the lower Complication die
-makes it a Failure with a Benefit. It generates no Power, including Tag
-Power, and Effort can’t buy Power after a failure, so the clock stays at
-0 of 3. The GM names a useful opening: the ledger drawer is locked, but
-the clerk’s key ring hangs by the door. That doesn’t copy any of the
-ledger, and it grants no free key, Weal or bonus. If Tarin acts on it,
-that is a new action under normal rules.</p></li>
-</ul>
-<div class="rb-art-figure">
-<p><img loading="lazy" src="../art/03-core_rules-example_of_play.jpg"
-alt="Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them." /></p>
-</div>
-<h2 id="core-design-notes">14. Design Notes — What Was Kept, Changed,
+<h2 id="core-design-notes">13. Design Notes — What Was Kept, Changed,
 Cut</h2>
 <table>
 <thead>
@@ -4937,7 +4831,7 @@ equipment</p></td>
 </tr>
 </tbody>
 </table>
-<h3 id="core-known-risks">14.1 Known Risks</h3>
+<h3 id="core-known-risks">13.1 Known Risks</h3>
 <ul>
 <li><p><strong>Currency load:</strong> pools + Tychē + Weal + Woe is the
 upper limit for medium crunch. Keep spend menus short on the
