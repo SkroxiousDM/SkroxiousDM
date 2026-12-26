@@ -4,6 +4,16 @@ subtitle: "Chapter I · Syntyche core rulebook"
 description: "Introduction, Chapter I of the Syntyche core rulebook, web edition."
 permalink: "/rules/core/introduction/"
 ---
+<style>
+@font-face { font-family: "Polymath"; font-weight: 400; font-display: block; src: url("../fonts/Polymath.otf") format("opentype"); }
+@font-face { font-family: "Polymath"; font-weight: 700; font-display: block; src: url("../fonts/Polymath-Bold.otf") format("opentype"); }
+.rb-die { display: inline-block; min-width: 5.5em; margin: 0 .2em; text-align: center; vertical-align: top; }
+.rb-die-face { display: block; font: 400 3rem/1.1 "Polymath"; font-variant-ligatures: normal; letter-spacing: normal; text-transform: none; color: #111; }
+.rb-die-comp .rb-die-face { font-weight: 700; }
+.rb-die-out .rb-die-face { color: #888; }
+.rb-die-label { display: block; font-size: .8em; }
+.rb-die-value { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
 <div class="rulebook">
 <nav class="rb-pager" aria-label="Chapter navigation">
 <a class="rb-up" href="../">Contents</a>
@@ -12,83 +22,806 @@ permalink: "/rules/core/introduction/"
 {% raw %}
 <div class="rb-chapter-blurb">
 <p><em>Syntyche (SIN-tih-kee) is a setting-neutral engine for tabletop
-roleplaying. This chapter explains what this book contains, how its
-rules are named and how settings build on it.</em><br />
+roleplaying. This chapter shows how play works and where to read next,
+then explains what this book contains and how its rules are
+named.</em><br />
 Roll 2d12 + Skill + Modifiers vs. Difficulty.</p>
 </div>
 {% endraw %}
 <nav class="rb-toc" aria-labelledby="rb-toc-title">
 <p id="rb-toc-title" class="rb-toc-title">In this chapter</p>
 <ul>
+<li><a href="#start-here">Start Here</a></li>
+<li><a href="#core-learn-to-play">Learn to Play</a></li>
 <li><a href="#about-this-book">About This Book</a></li>
 <li><a href="#notation">Notation</a></li>
 <li><a href="#terminology">Terminology</a></li>
 </ul>
 </nav>
 {% raw %}
-<h2 id="about-this-book">About This Book</h2>
-<p>This core rulebook holds the complete, setting-neutral rules of
-Syntyche: the engine, nine optional modules, and generic Descriptors,
-Playbooks and Focuses that work in any genre.</p>
+<h2 id="start-here">Start Here</h2>
+<p>One person is the <strong>Game Master</strong> (GM). Everyone else
+plays a <strong>player character</strong> (PC). The GM describes the
+world and plays everyone else in it. You say what your character does,
+and the group finds out what happens.</p>
+<h3 id="what-you-need">What You Need</h3>
+<ul>
+<li><p>A character sheet for each PC.</p></li>
+<li><p>Twelve-sided dice (d12s): at least four for each player, one of
+them a different colour to be the Complication die. Risky rolls, which
+are optional, add one more in another colour.</p></li>
+<li><p>A way to track Weal, Woe and Tychē Points, such as
+tokens.</p></li>
+</ul>
+<h3 id="where-to-read-next">Where to Read Next</h3>
 <table>
 <thead>
 <tr>
-<th><p>Ch.</p></th>
-<th><p>Chapter</p></th>
-<th><p>Contents</p></th>
+<th><p>If you are</p></th>
+<th><p>Read</p></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><p>I</p></td>
-<td><p>Introduction</p></td>
-<td><p>Terminology, renamed stats, notation, settings</p></td>
+<td><p><strong>A new player</strong></p></td>
+<td><p>Learn to Play, below, then Core Rules <a
+href="../core-rules/#core-character-creation">§3</a> to make a
+character</p></td>
 </tr>
 <tr>
-<td><p>II</p></td>
-<td><p>Core Rules</p></td>
-<td><p>The 2d12 roll, character creation, Tychē Points, Effects,
-Resistance and recovery, clocks, Truths, Weal and Woe, the conflict
-system, playbooks, advancement</p></td>
+<td><p><strong>Joining tonight</strong></p></td>
+<td><p>Learn to Play units 1–5 and 8, with Tarin (unit 2) or a character
+your GM supplies; units 6, 7 and 9 as they come up</p></td>
 </tr>
 <tr>
-<td><p>III</p></td>
-<td><p>Optional Modules</p></td>
-<td><p>Module A Boons &amp; Artifacts · Module B The Grind &amp; Travel
-· Module C Truth-Driven Sandbox · Module D Downtime · Module E Factions
-· Module F Inquiry &amp; Revelation · Module G Spellcraft · Module H
-True Names · Module I The Oracle</p></td>
+<td><p><strong>A new GM</strong></p></td>
+<td><p>Learn to Play, then Core Rules <a
+href="../core-rules/#core-core-resolution">§2</a>, <a
+href="../core-rules/#core-tyche-points">§4</a>, <a
+href="../core-rules/#core-truths">§8</a> and <a
+href="../core-rules/#core-weal-woe">§9</a>, then <a
+href="../core-rules/#core-conflict-system">§10</a> and Running Syntyche</p></td>
 </tr>
 <tr>
-<td><p>IV</p></td>
-<td><p>Adversaries</p></td>
-<td><p>GM rules for adversaries and opposition</p></td>
+<td><p><strong>Building a character</strong></p></td>
+<td><p>Core Rules <a href="../core-rules/#core-character-creation">§3</a>, then
+Generic Descriptors, Playbooks and Focuses</p></td>
 </tr>
 <tr>
-<td><p>V</p></td>
-<td><p>Generic Descriptors</p></td>
-<td><p>Descriptor rules and 24 setting-neutral Descriptors, six per
-pool</p></td>
+<td><p><strong>Looking up a rule</strong></p></td>
+<td><p>Glossary, and the quick reference sheets in Printable Game
+Aids</p></td>
 </tr>
 <tr>
-<td><p>VI</p></td>
-<td><p>Generic Playbooks</p></td>
-<td><p>Playbook and equipment rules; Bellator, Furcifer, Savant,
-Interlocutor, Explorator, Adept</p></td>
-</tr>
-<tr>
-<td><p>VII</p></td>
-<td><p>Generic Focuses</p></td>
-<td><p>Focus rules and 24 setting-neutral Focuses</p></td>
-</tr>
-<tr>
-<td><p>App.</p></td>
-<td><p>Quick Reference</p></td>
-<td><p>The roll, Difficulty, outcomes, bonus dice, recovery and the four
-currencies at a glance</p></td>
+<td><p><strong>Planning a campaign</strong></p></td>
+<td><p>Optional Modules, only those you will use</p></td>
 </tr>
 </tbody>
 </table>
+<h2 id="core-learn-to-play">Learn to Play</h2>
+<p>These units teach one session’s worth of rules in order, using one
+character, Tarin. They summarise. Where a summary and a full rule
+differ, the full rule wins.</p>
+<h3 id="unit-1-what-play-looks-like">Unit 1: What Play Looks Like</h3>
+<p>Play is a conversation. The GM describes, you say what your character
+does, you roll if needed, and the situation changes.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><p>Players</p></th>
+<th><p>GM</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Describes</strong></p></td>
+<td><p>What their characters try, and how</p></td>
+<td><p>The world, its people and what happens</p></td>
+</tr>
+<tr>
+<td><p><strong>Decides</strong></p></td>
+<td><p>Their characters’ choices and risks</p></td>
+<td><p>The Difficulty, the danger and what opponents do</p></td>
+</tr>
+<tr>
+<td><p><strong>Rolls</strong></p></td>
+<td><p>For their characters</p></td>
+<td><p>For opposition, where a rule calls for it</p></td>
+</tr>
+<tr>
+<td><p><strong>Records</strong></p></td>
+<td><p>Their own pools, statuses and points</p></td>
+<td><p>Woe, opposition and established facts</p></td>
+</tr>
+</tbody>
+</table>
+<p>Roll only when the outcome is <strong>uncertain</strong> and it
+<strong>matters</strong>. Otherwise the action simply happens.</p>
+<p>Tarin is in a customs office. He needs a copy of a shipping
+ledger.</p>
+<ul>
+<li><p><strong>GM:</strong> “The clerk has stepped out. The ledger lies
+open on his desk.”</p></li>
+<li><p><strong>Player:</strong> “I close the office door so the draught
+won’t turn the pages.”</p></li>
+<li><p><strong>GM:</strong> “Done. No roll.”</p></li>
+<li><p><strong>Player:</strong> “Then I copy the ledger before the clerk
+gets back.”</p></li>
+<li><p><strong>GM:</strong> “That’s uncertain, and it matters. Let’s
+agree what it takes.”</p></li>
+</ul>
+<p>Full rule: Core Rules <a href="../core-rules/#core-core-resolution">§2</a>
+and <a href="../core-rules/#core-difficulty-ladder">§2.2</a>.</p>
+<h3 id="unit-2-your-character-at-a-glance">Unit 2: Your Character at a
+Glance</h3>
+<p>Tarin’s character fits in one sentence: “I am a
+<strong>Light-Fingered Explorator</strong> who <strong>Always Has an
+Escape Plan</strong>.” The three parts are his Descriptor (temperament),
+Playbook (role and methods) and Focus (distinctive pursuit).</p>
+<p><strong>Pools</strong> are what you spend to try harder or resist
+harm. <strong>Edge</strong> makes a pool cheaper to use.</p>
+<table>
+<thead>
+<tr>
+<th><p>Pool</p></th>
+<th><p>Points</p></th>
+<th><p>Edge</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>Sōma (strength, endurance)</p></td>
+<td><p>11</p></td>
+<td><p>1</p></td>
+</tr>
+<tr>
+<td><p>Mētis (speed, stealth)</p></td>
+<td><p>13</p></td>
+<td><p>2</p></td>
+</tr>
+<tr>
+<td><p>Psychē (wits, notice)</p></td>
+<td><p>9</p></td>
+<td><p>0</p></td>
+</tr>
+<tr>
+<td><p>Pneuma (will, presence)</p></td>
+<td><p>9</p></td>
+<td><p>0</p></td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>skill</strong> adds to your roll. A skill not listed adds
+nothing.</p>
+<table>
+<thead>
+<tr>
+<th><p>Rating</p></th>
+<th><p>Skills</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>+4</p></td>
+<td><p>Survival</p></td>
+</tr>
+<tr>
+<td><p>+3</p></td>
+<td><p>Athletics, Notice</p></td>
+</tr>
+<tr>
+<td><p>+2</p></td>
+<td><p>Fight, Investigate, Stealth</p></td>
+</tr>
+<tr>
+<td><p>+1</p></td>
+<td><p>Endure, Lore, Persuade, Shoot</p></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>Specialisation:</strong> Athletics (Climbing), a free die
+when it directly applies.</p></li>
+<li><p><strong>Knowledge:</strong> River Trade Routes; Customs
+Paperwork.</p></li>
+<li><p><strong>Effort Level:</strong> 1. He can use Effort once on a
+roll.</p></li>
+<li><p><strong>Tychē Points:</strong> 3 at the start of each
+session.</p></li>
+</ul>
+<p>A <strong>tag</strong> is a short truth about your character. When it
+helps, it gives Power on a success. When it causes trouble, the GM can
+offer you a Tychē Point to accept that trouble. Tags never change the
+roll.</p>
+<table>
+<thead>
+<tr>
+<th><p>Tag</p></th>
+<th><p>Helps Tarin</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><em>My Hands Have a Mind of Their Own</em></p></td>
+<td><p>handle things without drawing notice</p></td>
+</tr>
+<tr>
+<td><p><em>Unattended Means Unclaimed</em></p></td>
+<td><p>spot something useful to take</p></td>
+</tr>
+<tr>
+<td><p><em>I Bring People Through</em></p></td>
+<td><p>find and pace a route for others</p></td>
+</tr>
+<tr>
+<td><p><em>The Land Leaves Signs</em></p></td>
+<td><p>follow trails and read changes</p></td>
+</tr>
+<tr>
+<td><p><em>I Know How I Am Leaving</em></p></td>
+<td><p>find exits and plan a withdrawal</p></td>
+</tr>
+<tr>
+<td><p><em>I Never Stake Everything</em></p></td>
+<td><p>keep something in reserve</p></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>Tracker.</strong> When he buys Discover while tracking or
+reading signs, he gets two answers.</p></li>
+<li><p><strong>Exit Strategy.</strong> In each new scene, he may ask one
+free question about exits or escape routes.</p></li>
+<li><p><strong>Gear:</strong> spear (+1 Maneuver tag) and hatchet (+1
+Attack tag), a tinderbox and a whistle. Normal load.</p></li>
+<li><p><strong>World Belief:</strong> “Locked gates decide who goes
+free. I have been shut in, so I will open a way out for those who
+can’t.”</p></li>
+<li><p><strong>Self Belief:</strong> “Nobody should be left without a
+way out. I will keep a fallback for my companions, even when it costs
+me.”</p></li>
+<li><p><strong>Other Belief:</strong> “Mira takes on too much alone. She
+stands up for us, so I will have her way out ready.”</p></li>
+<li><p><strong>Goal:</strong> “Copy the shipping ledger. It is done when
+I leave with the copy.”</p></li>
+<li><p><strong>Instinct:</strong> “When I enter a room, I find the way
+out first.”</p></li>
+<li><p><strong>Circle:</strong> River Boatmen. <strong>Contact:</strong>
+Nell, a ferry pilot.</p></li>
+</ul>
+<p>Full rule: Core Rules <a href="../core-rules/#core-character-creation">§3</a>
+Generic Descriptors, Playbooks and Focuses.</p>
+<h3 id="unit-3-from-intention-to-a-roll">Unit 3: From Intention to a
+Roll</h3>
+<p>Before the dice, agree six things.</p>
+<table>
+<thead>
+<tr>
+<th><p>Agree</p></th>
+<th><p>For Tarin</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>1. Goal:</strong> what you want</p></td>
+<td><p>A copy of the ledger.</p></td>
+</tr>
+<tr>
+<td><p><strong>2. Approach:</strong> how you do it</p></td>
+<td><p>He copies quickly and quietly at the desk, using
+Stealth.</p></td>
+</tr>
+<tr>
+<td><p><strong>3. Permission:</strong> can you try?</p></td>
+<td><p>Yes. The ledger is open, and he can write.</p></td>
+</tr>
+<tr>
+<td><p><strong>4. Requirement:</strong> what the whole goal
+takes</p></td>
+<td><p>A 3-segment clock, <em>Copy the Ledger</em>. Fewer segments give
+a partial copy.</p></td>
+</tr>
+<tr>
+<td><p><strong>5. Difficulty:</strong> the target</p></td>
+<td><p>Standard 15.</p></td>
+</tr>
+<tr>
+<td><p><strong>6. Danger:</strong> what could go wrong</p></td>
+<td><p>The clerk returns and spots him.</p></td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>clock</strong> is a row of boxes that you fill as you make
+progress. Common targets are Routine 9, Easy 12, Standard 15 and Hard
+18.</p>
+<p>Then check what applies. Tarin’s Stealth is +2. No status or
+Condition applies. His tag <em>My Hands Have a Mind of Their Own</em>
+can give 1 Power if he succeeds. He could spend Effort for a bonus die
+(3 − 2 Edge = 1 Mētis) but chooses not to. The requirement can’t change
+after the roll.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-roll">§2.1</a>, <a
+href="../core-rules/#core-difficulty-ladder">§2.2</a> and <a
+href="../core-rules/#core-effects">§5</a>.</p>
+<h3 id="unit-4-read-the-dice">Unit 4: Read the Dice</h3>
+<p>Roll two d12s. One is your <strong>Complication die</strong>; make it
+a different colour. Always keep <strong>the Complication die</strong>,
+whatever it shows, and <strong>the highest other die</strong>. Discard
+the rest. Add the two kept dice, your skill and any modifiers. Meet or
+beat the Difficulty to succeed.</p>
+<table>
+<thead>
+<tr>
+<th><p>Roll</p></th>
+<th><p>Dice</p></th>
+<th><p>Total</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>Two dice</p></td>
+<td><p><span class="rb-die rb-die-comp"><span class="rb-die-face" aria-hidden="true">4_ON_D12</span><span class="rb-die-label">Complication <span class="rb-die-value">4</span></span></span><span class="rb-die rb-die-plain"><span class="rb-die-face" aria-hidden="true">12_ON_D12</span><span class="rb-die-label">Action <span class="rb-die-value">12</span></span></span></p></td>
+<td><p>4 + 12 + 2 = <strong>18</strong></p></td>
+</tr>
+<tr>
+<td><p>With a bonus die</p></td>
+<td><p><span class="rb-die rb-die-comp"><span class="rb-die-face" aria-hidden="true">4_ON_D12</span><span class="rb-die-label">Complication <span class="rb-die-value">4</span></span></span><span class="rb-die rb-die-out"><span class="rb-die-face" aria-hidden="true">5_ON_D12</span><span class="rb-die-label">Discarded <span class="rb-die-value">5</span></span></span><span class="rb-die rb-die-plain"><span class="rb-die-face" aria-hidden="true">11_ON_D12</span><span class="rb-die-label">Bonus <span class="rb-die-value">11</span></span></span></p></td>
+<td><p>4 + 11 + 2 = <strong>17</strong></p></td>
+</tr>
+</tbody>
+</table>
+<p>You can add at most two bonus dice. You can’t keep a lower die to
+make the kept pair match.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-roll">§2.1</a>, <a
+href="../core-rules/#core-bonus-dice-effort">§2.4</a> and <a
+href="../core-rules/#core-dice-manipulation">§2.8</a>.</p>
+<h3 id="unit-5-read-the-outcome">Unit 5: Read the Outcome</h3>
+<p>The two kept dice answer two questions.</p>
+<ol>
+<li><p><strong>Did you succeed?</strong> Compare the total with the
+Difficulty.</p></li>
+<li><p><strong>Which outcome?</strong> Compare the Complication die with
+the other kept die, faces only. The table’s first column shows how the
+Complication die compares.</p></li>
+</ol>
+<table>
+<thead>
+<tr>
+<th><p>Die</p></th>
+<th><p>Total meets 15</p></th>
+<th><p>Total below 15</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Lower</strong></p></td>
+<td><p><strong>Clean Success</strong><br />
+4 and 12: you succeed.</p></td>
+<td><p><strong>Failure with a Benefit</strong><br />
+3 and 8: you fail, but get an opening.</p></td>
+</tr>
+<tr>
+<td><p><strong>Higher</strong></p></td>
+<td><p><strong>Success with Complication</strong><br />
+9 and 7: you succeed, and something goes wrong.</p></td>
+<td><p><strong>Failure with Complication</strong><br />
+8 and 3: you fail and suffer a complication.</p></td>
+</tr>
+<tr>
+<td><p><strong>Matching</strong></p></td>
+<td><p><strong>Critical Success</strong><br />
+8 and 8: 1 extra Power and a flourish.</p></td>
+<td><p><strong>Critical Failure</strong><br />
+5 and 5: a major complication.</p></td>
+</tr>
+</tbody>
+</table>
+<p>The GM may also call a roll Risky, which adds a separate die (<a
+href="../core-rules/#core-risky-rolls">§2.7</a>). That rule is optional.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-outcomes">§2.5</a>.</p>
+<h3 id="unit-6-turn-success-into-results">Unit 6: Turn Success into
+Results</h3>
+<p>Only a successful roll makes <strong>Power</strong>.</p>
+<table>
+<thead>
+<tr>
+<th><p>You get</p></th>
+<th><p>Power</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>For succeeding</p></td>
+<td><p>1</p></td>
+</tr>
+<tr>
+<td><p>For each full 3 points above the Difficulty</p></td>
+<td><p>+1</p></td>
+</tr>
+<tr>
+<td><p>For each relevant tag, at most 2</p></td>
+<td><p>+1</p></td>
+</tr>
+<tr>
+<td><p>For a Critical Success</p></td>
+<td><p>+1</p></td>
+</tr>
+</tbody>
+</table>
+<p>You spend Power on <strong>Effects</strong>, which are what your
+action accomplishes. Tarin buys <strong>Advance</strong>: 1 Power fills
+1 clock segment. Power you don’t spend becomes <strong>Weal</strong>,
+which the party shares (at most 6).</p>
+<p>After a success you can spend Effort for +1 Power, within your Effort
+Level. It can’t turn a failure into a success.</p>
+<table>
+<thead>
+<tr>
+<th><p>Dice and total</p></th>
+<th><p>Power</p></th>
+<th><p>Result</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>4 and 12, total 18</p></td>
+<td><p>3</p></td>
+<td><p><strong>Enough.</strong> The clock fills. He has the
+copy.</p></td>
+</tr>
+<tr>
+<td><p>3 and 11, total 16</p></td>
+<td><p>2</p></td>
+<td><p><strong>Short.</strong> 2 of 3 segments: only part of the
+ledger.</p></td>
+</tr>
+<tr>
+<td><p>9 and 7, total 18</p></td>
+<td><p>3</p></td>
+<td><p><strong>Complication.</strong> He has the copy, and the clerk
+returns early.</p></td>
+</tr>
+<tr>
+<td><p>3 and 8, total 13</p></td>
+<td><p>0</p></td>
+<td><p><strong>Failure with a Benefit.</strong> No copy, but the clerk’s
+key ring hangs by the door.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="rb-sidebar">
+<p><strong>A purchased Effect stays</strong><br />
+A successful roll isn’t the goal. The Effects you buy are what you
+achieve, and a complication can’t cancel or empty them.</p>
+</div>
+<p>Full rule: Core Rules <a href="../core-rules/#core-outcomes">§2.5</a>, <a
+href="../core-rules/#core-effects">§5</a> and <a
+href="../core-rules/#core-example-four-outcomes">§13.2</a>.</p>
+<h3 id="unit-7-handle-trouble">Unit 7: Handle Trouble</h3>
+<p>Tarin rolls 9 on the Complication die and 7: a total of 18 and
+<strong>3 Power</strong>, with a complication. The GM says what happens
+and how bad it is <strong>before</strong> anyone responds: “The clerk
+returns early and starts asking questions. This is
+<strong>minor</strong>.”</p>
+<table>
+<thead>
+<tr>
+<th><p>Severity</p></th>
+<th><p>Impact</p></th>
+<th><p>Buyoff</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>Minor</p></td>
+<td><p>Changes your next decision or makes a limited problem</p></td>
+<td><p>1 Woe</p></td>
+</tr>
+<tr>
+<td><p>Moderate</p></td>
+<td><p>Changes the scene or makes a large new problem</p></td>
+<td><p>2 Woe</p></td>
+</tr>
+<tr>
+<td><p>Major</p></td>
+<td><p>Escalates sharply or causes lasting trouble</p></td>
+<td><p>3 Woe</p></td>
+</tr>
+</tbody>
+</table>
+<p>Answer in this order.</p>
+<table>
+<thead>
+<tr>
+<th><p>Step</p></th>
+<th><p>Tarin</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>1. Hear it</strong> and its severity.</p></td>
+<td><p>Minor: the clerk asks questions.</p></td>
+</tr>
+<tr>
+<td><p><strong>2. Buy it off?</strong> Give the GM Woe to cancel it
+all.</p></td>
+<td><p>He declines to pay 1 Woe.</p></td>
+</tr>
+<tr>
+<td><p><strong>3. Assign Power.</strong> You may buy more with Effort or
+Weal. Fund your Effect first.</p></td>
+<td><p>All 3 Power goes to the clock.</p></td>
+</tr>
+<tr>
+<td><p><strong>4. Mitigate.</strong> Each spare Power lowers it one
+step.</p></td>
+<td><p>He has none spare.</p></td>
+</tr>
+<tr>
+<td><p><strong>5. Resist</strong> what remains once, lowering it one
+step.</p></td>
+<td><p>He declines.</p></td>
+</tr>
+<tr>
+<td><p><strong>6. Record it.</strong></p></td>
+<td><p>The clerk is asking around.</p></td>
+</tr>
+</tbody>
+</table>
+<p>No more Power can be bought once Resistance begins. To
+<strong>Resist</strong>, roll 2 dice plus your Edge in the fitting pool
+and read the highest. You pay that pool without subtracting Edge.</p>
+<table>
+<thead>
+<tr>
+<th><p>Highest die</p></th>
+<th><p>Two or more 12s</p></th>
+<th><p>9–12</p></th>
+<th><p>5–8</p></th>
+<th><p>1–4</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>Pool cost</p></td>
+<td><p>0, and clear a tier-1 status</p></td>
+<td><p>1</p></td>
+<td><p>2</p></td>
+<td><p>3</p></td>
+</tr>
+</tbody>
+</table>
+<p>Resisting a harmful status lowers it by 2 tiers.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-doubles">§2.6</a> and <a
+href="../core-rules/#core-resistance-harm-recovery">§6</a>.</p>
+<h3 id="unit-8-fictional-elements">Unit 8: Fictional Elements</h3>
+<p>Four kinds of fact can matter to a roll. Each does a different
+job.</p>
+<table>
+<thead>
+<tr>
+<th><p>Element</p></th>
+<th><p>On the roll</p></th>
+<th><p>Ends when</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Tag</strong><br />
+who you are<br />
+<em>My Hands Have a Mind of Their Own</em></p></td>
+<td><p>1 Power on a success. No modifier.</p></td>
+<td><p>It stays.</p></td>
+</tr>
+<tr>
+<td><p><strong>Personal status</strong><br />
+a state you are in<br />
+<em>cut hand −2</em></p></td>
+<td><p>−2 to actions that need that hand.</p></td>
+<td><p>Treated and healed.</p></td>
+</tr>
+<tr>
+<td><p><strong>Situational Condition</strong><br />
+an outside circumstance<br />
+<em>dim lamplight 2</em></p></td>
+<td><p>−2 to reading and copying.</p></td>
+<td><p>Someone brings more light.</p></td>
+</tr>
+<tr>
+<td><p><strong>Truth</strong><br />
+an established fact<br />
+<em>the office has one door</em></p></td>
+<td><p>No modifier. It decides what is possible.</p></td>
+<td><p>The fact changes.</p></td>
+</tr>
+</tbody>
+</table>
+<p>Suppose Tarin has a cut hand and poor light, and rolls 4 and 12: 4 +
+12 + Stealth 2 − <em>cut hand</em> 2 − <em>dim lamplight</em> 2 =
+<strong>14</strong>. He needs 15, so he fails. One status and one
+Condition both count. Among several of the same kind, use only the
+highest helpful and the highest harmful.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-tags">§3.4</a>, <a
+href="../core-rules/#core-personal-statuses">§5.1</a>, <a
+href="../core-rules/#core-situational-conditions">§5.2</a> and <a
+href="../core-rules/#core-truths">§8</a>.</p>
+<h3 id="unit-9-resources">Unit 9: Resources</h3>
+<table>
+<thead>
+<tr>
+<th><p>Resource</p></th>
+<th><p>Use it to</p></th>
+<th><p>Keeps</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Pools</strong><br />
+each PC</p></td>
+<td><p>pay for Effort, Help, Resistance and some abilities</p></td>
+<td><p>Spent until recovered</p></td>
+</tr>
+<tr>
+<td><p><strong>Tychē Points</strong><br />
+each PC</p></td>
+<td><p>reroll or add +2 (Invoke), declare a minor fact, or Resist at no
+cost</p></td>
+<td><p>3 each session; at most 6</p></td>
+</tr>
+<tr>
+<td><p><strong>Weal</strong><br />
+the party</p></td>
+<td><p>add dice or Power, ask a question, create a Truth and
+more</p></td>
+<td><p>At most 6; lose 1 each scene</p></td>
+</tr>
+<tr>
+<td><p><strong>Woe</strong><br />
+the GM</p></td>
+<td><p>add complications, power opponents and escalate</p></td>
+<td><p>2 per PC each session</p></td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>compel</strong> is an offer of trouble that fits a tag, a
+Scar, a Belief or your Instinct. “<em>Unattended Means Unclaimed</em>.
+The clerk’s seal ring is right there. You pocket it.”</p>
+<ul>
+<li><p><strong>Accept:</strong> it happens, and Tarin gains 1 Tychē
+Point.</p></li>
+<li><p><strong>Refuse:</strong> Tarin pays 1 Tychē Point. With none to
+pay, he accepts and gains the point.</p></li>
+</ul>
+<p>You <strong>run dry</strong> when a cost empties a pool or is more
+than it holds. If Tarin has 1 Pneuma and must pay 2, he pays 1 and takes
+a harmful status of tier 1 + the 1 point he couldn’t pay. It doesn’t
+take him out or refill the pool.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-tyche-points">§4</a>, <a
+href="../core-rules/#core-weal-woe">§9</a> and <a
+href="../core-rules/#core-running-dry">§6.1</a>.</p>
+<h3 id="unit-10-a-conflict">Unit 10: A Conflict</h3>
+<p>Use a <strong>conflict</strong> when the outcome deserves sustained
+attention, an opponent can resist, and several tactical choices could
+change the ending.</p>
+<p>Kade, Mira and Tarin want to get their friend through a warehouse
+gate. Two guards want to hold them until help arrives. The stakes are
+capture and nonlethal injury. Each side has
+<strong>Disposition</strong>, its shared ability to keep going: 8 each.
+Each side then secretly picks three actions, in order, and who takes
+each.</p>
+<table>
+<thead>
+<tr>
+<th><p>Action</p></th>
+<th><p>What Power does</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Attack</strong></p></td>
+<td><p>Removes opposing Disposition equal to the Power committed, plus
+1</p></td>
+</tr>
+<tr>
+<td><p><strong>Defend</strong></p></td>
+<td><p>Restores 1 Disposition per Power, up to your starting
+value</p></td>
+</tr>
+<tr>
+<td><p><strong>Feint</strong></p></td>
+<td><p>Removes Disposition as Attack does</p></td>
+</tr>
+<tr>
+<td><p><strong>Maneuver</strong></p></td>
+<td><p>Buys an edge, such as a bonus die or −3 to the other
+side</p></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Feint beats Defend and loses to Attack</strong>; the beaten
+action isn’t rolled. Two Attacks, two Defends or two Maneuvers are
+<strong>independent</strong>. Every other pair is
+<strong>versus</strong>: the higher total wins.</p>
+<table>
+<thead>
+<tr>
+<th><p>PCs / guards</p></th>
+<th><p>What happens</p></th>
+<th><p>PCs</p></th>
+<th><p>Gds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>1.</strong> Maneuver / Maneuver</p></td>
+<td><p>Independent. Mira gets a bonus die. The next PC takes
+−3.</p></td>
+<td><p>8</p></td>
+<td><p>8</p></td>
+</tr>
+<tr>
+<td><p><strong>2.</strong> Mira Attacks / Defend</p></td>
+<td><p>Mira wins 15 to 13 with 2 Power. The guards lose 3.</p></td>
+<td><p>8</p></td>
+<td><p>5</p></td>
+</tr>
+<tr>
+<td><p><strong>3.</strong> Tarin Defends / Feint</p></td>
+<td><p>Feint beats Defend. The guard can remove 3.</p></td>
+<td><p>7</p></td>
+<td><p>5</p></td>
+</tr>
+</tbody>
+</table>
+<p>Before that loss applies, Tarin accepts <em>sprained shoulder
+−3</em>: he holds the gate open while the others push through. This
+<strong>injury trade</strong> cancels 2 loss, so the PCs lose only 1. He
+can do it once per conflict.</p>
+<p>Neither side is at 0, so both pick three more actions. A side loses
+at 0, or when nobody can pursue its goal. A side may also offer to
+concede between volleys.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-conflict-system">§10</a>,
+<a href="../core-rules/#core-accepting-injury">§10.12</a> and <a
+href="../core-rules/#core-scripted-conflict">§13.1</a>.</p>
+<h3 id="unit-11-continuing">Unit 11: Continuing</h3>
+<p>Suppose the PCs win with 4 of their 8 Disposition left. They lost
+half, so they owe a <strong>Significant</strong> compromise: one agreed
+cost on their victory. Tarin’s shoulder can count toward it once.</p>
+<table>
+<thead>
+<tr>
+<th><p>Track</p></th>
+<th><p>After the gate</p></th>
+<th><p>It comes back when</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p><strong>Disposition</strong></p></td>
+<td><p>The fight is over</p></td>
+<td><p>Set fresh in a new conflict</p></td>
+</tr>
+<tr>
+<td><p><strong>Pools</strong></p></td>
+<td><p>Spent points stay spent</p></td>
+<td><p>You rest</p></td>
+</tr>
+<tr>
+<td><p><strong>Statuses</strong></p></td>
+<td><p><em>sprained shoulder −3</em> stays</p></td>
+<td><p>Treatment and healing time</p></td>
+</tr>
+</tbody>
+</table>
+<p>Ordinary treatment takes the shoulder to −2. One full day of safe
+rest then takes it to −1, and one more full night removes it.</p>
+<p>Full rule: Core Rules <a href="../core-rules/#core-rest-recovery">§6.5</a>,
+<a href="../core-rules/#core-treatment-healing">§6.6</a> and <a
+href="../core-rules/#core-compromise">§10.14</a>.</p>
+<h2 id="about-this-book">About This Book</h2>
+<p>This core rulebook holds the complete, setting-neutral rules of
+Syntyche: the engine, nine optional modules, and generic Descriptors,
+Playbooks and Focuses that work in any genre.</p>
 <p>When a rule here mentions another chapter, it uses that chapter’s
 name and section number. For example, <strong>Core Rules §4.1</strong>
 means Chapter II, section 4.1. A bare reference such as
@@ -165,41 +898,6 @@ confusion, illusion, deception, madness from knowledge</p></td>
 <td><p><strong>Pneuma</strong></p></td>
 <td><p>Pool: spirit, will, presence, faith, the supernatural. Resists
 fear, despair, possession, corruption, social pressure</p></td>
-</tr>
-</tbody>
-</table>
-<table>
-<thead>
-<tr>
-<th><p>House name</p></th>
-<th><p>Generic core playbook</p></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><p><strong>Bellator</strong></p></td>
-<td><p>Front-line muscle; anchor Fight or Brawl</p></td>
-</tr>
-<tr>
-<td><p><strong>Furcifer</strong></p></td>
-<td><p>Infiltrator, scout, thief; anchor Stealth</p></td>
-</tr>
-<tr>
-<td><p><strong>Savant</strong></p></td>
-<td><p>Scholar, detective, scientist; anchor Lore or
-Investigate</p></td>
-</tr>
-<tr>
-<td><p><strong>Interlocutor</strong></p></td>
-<td><p>Diplomat, con artist, leader; anchor Persuade</p></td>
-</tr>
-<tr>
-<td><p><strong>Explorator</strong></p></td>
-<td><p>Ranger, pilot, explorer; anchor Survival</p></td>
-</tr>
-<tr>
-<td><p><strong>Adept</strong></p></td>
-<td><p>Mage, psychic, hacker; anchor Arcana or Tech</p></td>
 </tr>
 </tbody>
 </table>
