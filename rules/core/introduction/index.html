@@ -11,8 +11,10 @@ permalink: "/rules/core/introduction/"
 .rb-die-face { display: block; font: 400 3rem/1.1 "Polymath"; font-variant-ligatures: normal; letter-spacing: normal; text-transform: none; color: #111; }
 .rb-die-comp .rb-die-face { font-weight: 700; }
 .rb-die-out .rb-die-face { color: #888; }
+.rb-die-small { min-width: 0; }
+.rb-die-small .rb-die-face { font-size: 2.2rem; }
 .rb-die-label { display: block; font-size: .8em; }
-.rb-die-value { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.rb-die-value, .rb-die-small .rb-die-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 </style>
 <div class="rulebook">
 <nav class="rb-pager" aria-label="Chapter navigation">
@@ -457,32 +459,37 @@ Level. It can’t turn a failure into a success.</p>
 <table>
 <thead>
 <tr>
-<th><p>Dice and total</p></th>
+<th><p>Dice</p></th>
+<th><p>Total</p></th>
 <th><p>Power</p></th>
 <th><p>Result</p></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><p>4 and 12, total 18</p></td>
+<td><p><span class="rb-die rb-die-comp rb-die-small"><span class="rb-die-face" aria-hidden="true">4_ON_D12</span><span class="rb-die-label">Complication <span class="rb-die-value">4</span></span></span><span class="rb-die rb-die-plain rb-die-small"><span class="rb-die-face" aria-hidden="true">12_ON_D12</span><span class="rb-die-label">Action <span class="rb-die-value">12</span></span></span></p></td>
+<td><p>18</p></td>
 <td><p>3</p></td>
 <td><p><strong>Enough.</strong> The clock fills. He has the
 copy.</p></td>
 </tr>
 <tr>
-<td><p>3 and 11, total 16</p></td>
+<td><p><span class="rb-die rb-die-comp rb-die-small"><span class="rb-die-face" aria-hidden="true">3_ON_D12</span><span class="rb-die-label">Complication <span class="rb-die-value">3</span></span></span><span class="rb-die rb-die-plain rb-die-small"><span class="rb-die-face" aria-hidden="true">11_ON_D12</span><span class="rb-die-label">Action <span class="rb-die-value">11</span></span></span></p></td>
+<td><p>16</p></td>
 <td><p>2</p></td>
 <td><p><strong>Short.</strong> 2 of 3 segments: only part of the
 ledger.</p></td>
 </tr>
 <tr>
-<td><p>9 and 7, total 18</p></td>
+<td><p><span class="rb-die rb-die-comp rb-die-small"><span class="rb-die-face" aria-hidden="true">9_ON_D12</span><span class="rb-die-label">Complication <span class="rb-die-value">9</span></span></span><span class="rb-die rb-die-plain rb-die-small"><span class="rb-die-face" aria-hidden="true">7_ON_D12</span><span class="rb-die-label">Action <span class="rb-die-value">7</span></span></span></p></td>
+<td><p>18</p></td>
 <td><p>3</p></td>
 <td><p><strong>Complication.</strong> He has the copy, and the clerk
 returns early.</p></td>
 </tr>
 <tr>
-<td><p>3 and 8, total 13</p></td>
+<td><p><span class="rb-die rb-die-comp rb-die-small"><span class="rb-die-face" aria-hidden="true">3_ON_D12</span><span class="rb-die-label">Complication <span class="rb-die-value">3</span></span></span><span class="rb-die rb-die-plain rb-die-small"><span class="rb-die-face" aria-hidden="true">8_ON_D12</span><span class="rb-die-label">Action <span class="rb-die-value">8</span></span></span></p></td>
+<td><p>13</p></td>
 <td><p>0</p></td>
 <td><p><strong>Failure with a Benefit.</strong> No copy, but the clerk’s
 key ring hangs by the door.</p></td>
