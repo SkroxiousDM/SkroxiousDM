@@ -12,7 +12,7 @@ permalink: "/rules/core/running-syntyche/"
 </nav>
 {% raw %}
 <div class="rb-chapter-blurb">
-<p><em>Build opposition on an index card, budget the fight, script it,
+<p><em>Build opposition on an index card, gauge the fight, script it,
 and run it through the conflict system. Terse reference for the
 GM.</em><br />
 Every adversary has one thing it is clearly best at. Show the table the
@@ -26,7 +26,7 @@ Tell.</p>
 <li><a href="#adv-card">2. The Card</a></li>
 <li><a href="#adv-building-adversary">3. Building an Adversary</a></li>
 <li><a href="#adv-kind-packages">4. Kind Packages</a></li>
-<li><a href="#adv-encounter-budget">5. Encounter Budget</a></li>
+<li><a href="#adv-encounter-budget">5. Encounter Difficulty</a></li>
 <li><a href="#adv-running-adversaries">6. Running Adversaries</a></li>
 <li><a href="#adv-special-rulings">7. Special Rulings</a></li>
 <li><a href="#adv-templates">8. Templates</a></li>
@@ -38,16 +38,20 @@ Tell.</p>
 <h2 id="adv-principles">1. Principles</h2>
 <ul>
 <li><p><strong>No pools.</strong> Ordinary adversaries don’t track Sōma,
-Mētis, Psychē or Pneuma. <strong>Grit</strong> contributes to their
-side’s starting shared Disposition; it isn’t a personal track.
-<strong>Shrugs</strong> are free Resists. Rivals built as full PCs use
-their PC resources and applicable exceptions.</p></li>
-<li><p><strong>Flat Tag Power.</strong> Ratings don’t include tags.
-Wherever the core adds Tag Power (Core Rules <a
-href="../core-rules/#core-outcomes">§2.5</a>), an adversary adds exactly
-<strong>1</strong>, however many power tags it has: a win or success
-gives 2 Power plus margin, and a loss or failure gives none. PCs still
-Discover, Suppress and compel its tags.</p></li>
+Mētis, Psychē or Pneuma. <strong>Grit</strong> sets what they can bring
+to their side’s starting Disposition. <strong>Shrugs</strong> are free
+Resists. Rivals built as full PCs use their PC resources and applicable
+exceptions.</p></li>
+<li><p><strong>Tags give Power.</strong> Ratings don’t include tags. On
+a success or a won versus roll, each relevant power tag adds +1 Tag
+Power, to a maximum of +2 per action, as it does for PCs (Core Rules <a
+href="../core-rules/#core-outcomes">§2.5</a>). Normally count two for an
+adversary’s action, provided both tags fit the approach. Power from a
+Role trait or a Special counts towards the same maximum, except Heavy
+Hitter (<a href="#adv-building-adversary">§3</a>, Step 3) and
+Savage Bite (<a href="#adv-kind-packages">§4</a>). A failure or
+lost versus roll gives none. PCs can Discover, Suppress and compel an
+adversary’s tags.</p></li>
 </ul>
 <ul>
 <li><p><strong>Woe is fuel.</strong> Ordinary adversaries buy bonus dice
@@ -60,8 +64,8 @@ something to script around.</p></li>
 cut it.</p></li>
 </ul>
 <h2 id="adv-card">2. The Card</h2>
-<pre><code>NAME — Kind · Rank · Role                              Threat N
-Grit N · Guard +N · Shrugs N · Armour N
+<pre><code>NAME — Kind · Rank · Role                                Grit N
+Strong in: type N · Poor in: type N · Shrugs N · Armour N
 Attack +N · Defend +N · Feint +N · Maneuver +N · Other +N
 Harm: status (source)
 Power tags: … · Weakness tags: …
@@ -81,14 +85,18 @@ Wants: what it is after in this scene
 <tbody>
 <tr>
 <td><p>Grit</p></td>
-<td><p>The adversary’s contribution to its side’s starting shared
-Disposition. Add up Grit across a side; adversary sides don’t roll for
-Disposition. Don’t track or deplete individual Grit shares.</p></td>
+<td><p>Sets the adversary’s ratings and its Disposition value. It isn’t
+a personal track.</p></td>
 </tr>
 <tr>
-<td><p>Guard</p></td>
-<td><p>Added to Standard 15 when a PC’s independent roll targets this
-adversary.</p></td>
+<td><p>Strong in</p></td>
+<td><p>One conflict type, or up to two for a Great or Paramount
+adversary, where its Disposition value is 2 × Grit.</p></td>
+</tr>
+<tr>
+<td><p>Poor in</p></td>
+<td><p>One conflict type where its Disposition value is half Grit,
+rounded up.</p></td>
 </tr>
 <tr>
 <td><p>Shrugs</p></td>
@@ -111,13 +119,9 @@ conflict.</p></td>
 <td><p>Status inflicted by a successful Attack outside a conflict. Tiers
 equal Power.</p></td>
 </tr>
-<tr>
-<td><p>Threat</p></td>
-<td><p>Its cost against the encounter budget. Always equals
-Grit.</p></td>
-</tr>
 </tbody>
 </table>
+<p>In every other conflict type, its Disposition value is its Grit.</p>
 <p><strong>Reduction and payments.</strong> Ordinary NPCs apply at most
 one eligible reduction per imposed status application (Core Rules <a
 href="../core-rules/#core-npcs-harm">§10.15</a>); don’t stack Armour and
@@ -137,11 +141,11 @@ a Kind supplied by the setting.</p>
 <thead>
 <tr>
 <th><p>Rank</p></th>
-<th><p>Grit = Threat</p></th>
+<th><p>Grit</p></th>
+<th><p>Strong / other / poor</p></th>
 <th><p>Best / Fair / Weak</p></th>
-<th><p>Guard</p></th>
 <th><p>Shrugs</p></th>
-<th><p>Tags: power / weakness</p></th>
+<th><p>Weakness tags</p></th>
 <th><p>Specials</p></th>
 </tr>
 </thead>
@@ -149,53 +153,89 @@ a Kind supplied by the setting.</p>
 <tr>
 <td><p>Minion group (3–6 Bodies)</p></td>
 <td><p>3</p></td>
-<td><p>+2 / +0 / −2</p></td>
-<td><p>+0</p></td>
+<td><p>6 / 3 / 2</p></td>
+<td><p>+2 / +1 / −1</p></td>
 <td><p>Bodies</p></td>
-<td><p>2 / 1</p></td>
+<td><p>1</p></td>
 <td><p>1 group trait</p></td>
 </tr>
 <tr>
 <td><p>Minor</p></td>
 <td><p>3</p></td>
-<td><p>+3 / +1 / −1</p></td>
-<td><p>+0</p></td>
+<td><p>6 / 3 / 2</p></td>
+<td><p>+2 / +1 / −1</p></td>
 <td><p>0</p></td>
-<td><p>2 / 1</p></td>
+<td><p>1</p></td>
 <td><p>1</p></td>
 </tr>
 <tr>
 <td><p>Established</p></td>
 <td><p>5</p></td>
+<td><p>10 / 5 / 3</p></td>
 <td><p>+4 / +2 / +0</p></td>
-<td><p>+1</p></td>
 <td><p>1</p></td>
-<td><p>3 / 1</p></td>
+<td><p>1</p></td>
 <td><p>2</p></td>
 </tr>
 <tr>
 <td><p>Great</p></td>
 <td><p>8</p></td>
+<td><p>16 / 8 / 4</p></td>
 <td><p>+6 / +3 / +1</p></td>
-<td><p>+2</p></td>
 <td><p>2</p></td>
-<td><p>4 / 2</p></td>
+<td><p>2</p></td>
 <td><p>3</p></td>
 </tr>
 <tr>
 <td><p>Paramount</p></td>
 <td><p>12</p></td>
-<td><p>+8 / +5 / +2</p></td>
-<td><p>+3</p></td>
+<td><p>24 / 12 / 6</p></td>
+<td><p>+8 / +4 / +2</p></td>
 <td><p>3</p></td>
-<td><p>5 / 2</p></td>
+<td><p>2</p></td>
 <td><p>4</p></td>
 </tr>
 </tbody>
 </table>
-<p>Rank is how dangerous it is <em>now</em>. It sets every number.
-Settings supply any Kind-specific construction exceptions; don’t add a
-setting bonus again when its listed Grit already includes it.</p>
+<p>Rank is how dangerous it is <em>now</em>. It sets every number on the
+card except Armour and the number of power tags.</p>
+<p>Settings supply any Kind-specific construction exceptions; don’t add
+a setting bonus again when its listed Grit already includes it.</p>
+<p><strong>Other Grit values.</strong> Divide Grit by 3 and round up to
+find the Fair rating. Best is twice Fair, and Weak is Fair − 2.</p>
+<p><strong>Strong and poor conflicts.</strong> Choose one conflict type
+the adversary is strong in and one it is poor in (Core Rules <a
+href="../core-rules/#core-conflict-types">§10.4</a>). A Great or Paramount
+adversary can be strong in a second type. Base both on who it is: a
+duellist is strong in a Fight, and a proud lord may be poor in an
+Argument.</p>
+<p><strong>Armour.</strong> Set Armour by what it wears or what covers
+it, not by Rank.</p>
+<table>
+<thead>
+<tr>
+<th><p>Protection</p></th>
+<th><p>Armour</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>None</p></td>
+<td><p>0</p></td>
+</tr>
+<tr>
+<td><p>Light armour or thick hide</p></td>
+<td><p>1</p></td>
+</tr>
+<tr>
+<td><p>Heavy armour or plating</p></td>
+<td><p>2</p></td>
+</tr>
+</tbody>
+</table>
+<p>Armour never goes above 2. For an unusually tough adversary, such as
+a dragon or war machine, add 1 Shrug to its Rank’s number, or 2 if it’s
+exceptional.</p>
 <p><strong>Tiers.</strong> Minion groups are the mob. Minor and
 Established are rivals. Great and Paramount can serve as bosses, but
 Rank alone doesn’t grant Boss Phases. Explicit phased-boss designation
@@ -232,6 +272,26 @@ Complication die, critical outcomes and ability-created matches follow
 Core Rules <a href="../core-rules/#core-outcomes">§2.5</a> and <a
 href="../core-rules/#core-scripting-volleys">§10.5</a>. The listed benchmarks
 aren’t current encounter-balance validation.</p>
+<h4 id="adv-paramount-limits">Paramount limits</h4>
+<p>A Paramount adversary can be beaten, but not every victory is open
+from the start. These limits apply in every conflict type, to anyone who
+opposes it.</p>
+<ul>
+<li><p><strong>A win can drive it off, but can’t kill or capture
+it.</strong> Permanently destroying a construct or spirit counts as
+killing it.</p></li>
+<li><p><strong>A win can gain concessions from it, but can’t make it
+give up what its card says it Wants.</strong></p></li>
+</ul>
+<p><strong>Getting past a limit.</strong> The PCs must know one of its
+weaknesses and have a real means to use it. Knowing that the Drowned
+King fears his true name isn’t enough; they also need the name.</p>
+<p><strong>Set the goal at setup.</strong> The PCs can’t raise their
+goal during the conflict. If they set out to drive it off, killing or
+capturing it takes a new conflict. If they set out to kill or capture
+it, learning the weakness during the fight counts.</p>
+<p>Tell the players about a limit before they commit to a goal it
+blocks.</p>
 <h3 id="step-3-role">Step 3 — Role</h3>
 <p>The Role names the Best action and gives one trait. Assign Fair to
 two other actions and Weak to the last. A Beast or simple machine has no
@@ -249,7 +309,8 @@ Feint: it gets Best, Fair, Fair.</p>
 <td><p>Brute</p></td>
 <td><p>Attack</p></td>
 <td><p><strong>Heavy Hitter.</strong> First successful Attack each
-exchange gets +1 Power. Resolve area effects under Core Rules <a
+exchange gets +1 Power, outside the +2 cap. It doesn’t stack with Savage
+Bite. Resolve area effects under Core Rules <a
 href="../core-rules/#core-area-effects">§10.17</a> don’t multiply this bonus
 across shared Disposition. Outside conflicts, its Harm is +1
 tier.</p></td>
@@ -300,19 +361,28 @@ changing its side’s script costs 2 Woe (not 3).</p></td>
 </tr>
 </tbody>
 </table>
+<p>With two relevant power tags, Heavy Hitter or Savage Bite brings the
+total to +3. That’s the most an adversary can add from tags, its Role
+and Specials.</p>
 <h3 id="step-4-tags">Step 4 — Tags</h3>
-<p>Write as many as the Rank allows.</p>
+<p>Write as many power tags as the adversary needs and the card can
+hold. Rank sets the number of weakness tags.</p>
 <ul>
-<li><p><strong>Power tags</strong> explain the Best action and what the
-adversary can do: faster than you can see, old-world steel, a hundred
-donors. They add nothing to the roll; together they justify its flat Tag
-Power.</p></li>
+<li><p><strong>Power tags</strong> say what the adversary is good at and
+why: faster than you can see, old-world steel, a hundred donors. They
+add nothing to the roll. A relevant power tag adds +1 Tag Power to an
+action (<a href="#adv-principles">§1</a>) and +1 to starting
+Disposition (<a href="#adv-setup">§6.1</a>).</p></li>
 <li><p><strong>Weakness tags</strong> are levers PCs can find with
 Discover: proud beyond reason, fears fire, fixed in place.</p></li>
-<li><p><strong>Suppressing a power tag</strong> (Weaken 1, Disarm 3,
-Called Shot): for the scene, the adversary adds no Tag Power on actions
-that tag explained. If the tag powers a Special, the Special is off for
-the scene instead.</p></li>
+<li><p><strong>Suppressing a power tag.</strong> Weaken 1 or Called Shot
+suppresses it until the scene ends. Disarm 3 suppresses it for the rest
+of the conflict, when the tag is a weapon, shield or other asset it can
+disable; it never works on worn armour. While suppressed, the tag adds
+no Tag Power. If it added to starting Disposition, the side also loses 1
+current Disposition. Starting Disposition, the recovery cap and the
+compromise reference don’t change. If the tag powers a Special, the
+Special is off while the tag is suppressed.</p></li>
 <li><p><strong>A Discovered weakness</strong> supplies <strong>+1
 Power</strong> to a PC action whose approach exploits it,
 <strong>outside</strong> the +2 Tag Power cap. It applies on the same
@@ -382,14 +452,16 @@ href="../core-rules/#core-area-effects">§10.17</a>. Establish the area and
 everyone it can reach; there is no automatic ally/enemy selection. An
 area Attack or Feint removes its committed Power + 1 from shared
 Disposition once, plus 1 per additional opposing participant affected.
-No individual shares or spill-over. A group represented by one rules
-entry counts as one participant, not one per Body. Explicit statuses
-apply at full purchased or listed tier to every affected character, with
-separate Resistance or NPC reduction. An ordinary conflict Attack gains
-no status merely for being an area effect. Apply both layers only when
-an explicit rule grants both. At most one participant may accept an
-injury trade against the combined loss of a single area Attack or
-Feint.</p>
+No individual shares or spill-over, except on a boss side: take the loss
+from the escorts the area reached, then other escorts, then the boss (<a
+href="#adv-bosses-escorts">§9.2</a>). A group represented by one
+rules entry counts as one participant, not one per Body. Explicit
+statuses apply at full purchased or listed tier to every affected
+character, with separate Resistance or NPC reduction. An ordinary
+conflict Attack gains no status merely for being an area effect. Apply
+both layers only when an explicit rule grants both. At most one
+participant may accept an injury trade against the combined loss of a
+single area Attack or Feint.</p>
 <div class="rb-art-figure">
 <p><img loading="lazy" src="../art/19-adversaries-area_rule.jpg"
 alt="A field naturalist’s sketchbook of strange creatures, each with notes on its weak points." /></p>
@@ -429,7 +501,7 @@ href="#adv-dirty-trick">§7.8</a>).</p></td>
 </tr>
 <tr>
 <td><p>Call for Help</p></td>
-<td><p>2 per copy</p></td>
+<td><p>1 per copy</p></td>
 <td><p>Action-free named-reserve call. Use the caller-specific package,
 shared call window and arrival procedure (<a
 href="#adv-reinforcements">§§6.5</a>, <a
@@ -493,7 +565,8 @@ href="../core-rules/#core-actions-effects">§10.7</a>.</p></td>
 <tr>
 <td><p>Savage Bite</p></td>
 <td><p>1</p></td>
-<td><p>+1 Power on a successful Attack.</p></td>
+<td><p>+1 Power on a successful Attack, outside the +2 cap. It doesn’t
+stack with Heavy Hitter.</p></td>
 </tr>
 <tr>
 <td><p>Thick Hide</p></td>
@@ -517,7 +590,7 @@ href="#adv-deferred-special-injuries">§7.3</a>).</p></td>
 </tr>
 <tr>
 <td><p>Howl</p></td>
-<td><p>2</p></td>
+<td><p>1</p></td>
 <td><p>Action-free call to one shared reserve Hound Pack; exchange-end
 arrival, delayed by blocked routes without further payment (<a
 href="#adv-howl">§7.13</a>).</p></td>
@@ -625,56 +698,14 @@ Lockdown, Bolt and the named reinforcement packages use <a
 href="#adv-shared-special-timing">§§7.7</a>–<a
 href="#adv-caller-specific-reserve-packages">7.15</a>. Their
 shared timing grants no additional action or activation permission.</p>
-<h2 id="adv-encounter-budget">5. Encounter Budget</h2>
-<p><strong>Legacy calibration.</strong> The retained budget uses
-<strong>P</strong> = about 8 plus party size as a historical benchmark,
-not the current PC setup formula. Current rolled setup divides 2d12 +
-Disposition skill + highest pool Edge by 3, rounds down, then adds
-backers and flat modifiers at full value before the minimum of 1 and
-Superiority (Core Rules <a href="../core-rules/#core-setup">§10.2</a>–<a
-href="../core-rules/#core-superiority">10.3</a>). Recalibrate the expectations
-below against that procedure; this pass changes no Threat, Grit or
-budget numbers. Spend Threat (= Grit) against the retained benchmark
-only with that limitation in mind. (Playtest Value)</p>
-<table>
-<thead>
-<tr>
-<th><p>Difficulty</p></th>
-<th><p>Threat budget</p></th>
-<th><p>Extra Woe</p></th>
-<th><p>Legacy expectation</p></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><p>Easy</p></td>
-<td><p>½ P</p></td>
-<td><p>none</p></td>
-<td><p>PCs win without spending Tychē. Openers and calibration.</p></td>
-</tr>
-<tr>
-<td><p>Standard</p></td>
-<td><p>P</p></td>
-<td><p>none</p></td>
-<td><p>PCs should win and take a Minor or Significant
-compromise.</p></td>
-</tr>
-<tr>
-<td><p>Hard</p></td>
-<td><p>P + 3</p></td>
-<td><p>+2</p></td>
-<td><p>PCs win only if they play well. One bad Disposition roll can lose
-it.</p></td>
-</tr>
-<tr>
-<td><p>Deadly</p></td>
-<td><p>P + 6 or more</p></td>
-<td><p>+4</p></td>
-<td><p>Signpost it. Flight, bargaining or burning Tychē are real
-outcomes.</p></td>
-</tr>
-</tbody>
-</table>
+<h2 id="adv-encounter-budget">5. Encounter Difficulty</h2>
+<p>Compare the adversary side’s starting Disposition for this conflict
+(<a href="#adv-setup">§6.1</a>) with the party’s expected start.
+Do this before Superiority. (Playtest Value)</p>
+<p><strong>The party’s expected start.</strong> Add 13 + the leader’s
+Disposition skill + the highest Edge in that skill’s pool. Divide by 3
+and round down. Then add the expected backers and any flat modifiers.
+With a leader at skill +4 and Edge 2, and everyone else backing:</p>
 <table>
 <thead>
 <tr>
@@ -687,14 +718,61 @@ outcomes.</p></td>
 </thead>
 <tbody>
 <tr>
-<td><p>Legacy P</p></td>
+<td><p>Expected start</p></td>
+<td><p>7</p></td>
+<td><p>8</p></td>
+<td><p>9</p></td>
 <td><p>10</p></td>
-<td><p>11</p></td>
-<td><p>12</p></td>
-<td><p>13</p></td>
 </tr>
 </tbody>
 </table>
+<table>
+<thead>
+<tr>
+<th><p>Difficulty</p></th>
+<th><p>Adversary start</p></th>
+<th><p>Extra Woe</p></th>
+<th><p>What to expect</p></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><p>Easy</p></td>
+<td><p>3 or more lower</p></td>
+<td><p>none</p></td>
+<td><p>Openers and light opposition.</p></td>
+</tr>
+<tr>
+<td><p>Standard</p></td>
+<td><p>Within 2</p></td>
+<td><p>none</p></td>
+<td><p>A fair contest that usually costs something.</p></td>
+</tr>
+<tr>
+<td><p>Hard</p></td>
+<td><p>3 to 5 higher</p></td>
+<td><p>+2</p></td>
+<td><p>The PCs need to play well. One bad Disposition roll can lose
+it.</p></td>
+</tr>
+<tr>
+<td><p>Deadly</p></td>
+<td><p>6 or more higher</p></td>
+<td><p>+4</p></td>
+<td><p>Signpost it. Flight, bargaining or burning Tychē are real
+outcomes.</p></td>
+</tr>
+</tbody>
+</table>
+<p>These bands are a starting point, not a promise. They don’t count
+action ratings, so treat a Great adversary as harder than its band
+suggests, and any Paramount as at least Deadly. Extra Woe still follows
+the starting total.</p>
+<p><em>Example:</em> four PCs expect to start at 9. The Bounty Veteran
+and Hired Gun start a Fight at 13, which is 4 higher, so it’s Hard. In a
+Negotiation, the Veteran is poor: 3, +1 for the Hired Gun, and +1 for
+<em>a veteran hunter’s reputation</em> gives 5. That’s 4 lower, so it’s
+Easy. Talking is the better plan, if the PCs think of it.</p>
 <ul>
 <li><p><strong>Mix at least two Roles.</strong> A Controller with a
 Skirmisher pack and a Minor Brute gives players script
@@ -706,7 +784,9 @@ plus any setting-provided introduction Woe can stack fast. If the
 encounter already carries introduction Woe, treat Hard as Standard plus
 Woe.</p></li>
 <li><p><strong>Disposition-cutting PC abilities</strong> (such as −2 or
-−3 to the opposing side) apply after the budget.</p></li>
+−3 to the opposing side) apply after this comparison.</p></li>
+<li><p><strong>Reinforcements</strong> aren’t included. Judge them by
+their Woe cost and arrival.</p></li>
 <li><p><strong>Superiority</strong> (Know Thy Foe, Know Thy Battlefield,
 Know Thy Players) lowers opposing Disposition by 1 per eligible distinct
 category, up to 3, after other setup modifiers and the minimum of 1.
@@ -719,22 +799,10 @@ href="../core-rules/#core-defeat-mutual-defeat-concession">§10.13</a>). Symmetr
 and eligibility remain (Playtest Value) (Core Rules <a
 href="../core-rules/#core-superiority">§10.3</a>).</p></li>
 <li><p><strong>Variance warning.</strong> The PCs’ Disposition roll can
-materially change the matchup; adversary Grit is fixed. If the result
-makes the struggle unusually dangerous, signpost it and offer exits
-rather than treating the legacy difficulty label as a
-guarantee.</p></li>
+change the matchup, but the adversaries’ start is fixed. If the result
+makes the struggle unusually dangerous, signpost it and offer
+exits.</p></li>
 </ul>
-<p>Test legal opposition near a declared party profile’s expected setup
-start, that expectation +2 and +4, before opposing Superiority. Record
-actual Grit where legal packages can’t match. Retain Threat = Grit and
-rank construction. Keep builds, resources, tactics, interaction matrix,
-reserve packages, deferred cap and initial Woe fixed within matched
-comparisons; vary Woe separately. Record outcome, mutual defeat,
-compromise, volleys, Woe, repair, protection, phases, reserve Grit
-introduced and lasting costs. Track initial Grit, available reserve
-Grit, actual introduced Grit and call costs separately. No validated
-reserve-budget surcharge or numerical recalibration is established. Win
-rate alone is insufficient.</p>
 <div class="rb-art-figure">
 <p><img loading="lazy" src="../art/65-adversaries-encounter_budget.jpg"
 alt="A set of balance scales, a lone sword outweighing a heap of small daggers." /></p>
@@ -746,17 +814,28 @@ alt="A set of balance scales, a lone sword outweighing a heap of small daggers."
 href="../core-rules/#core-setup">§10.2</a>). State whether death is possible
 before any roll.</p></li>
 <li><p>Before calculating starting Disposition, record any eligible
-phased-boss designation and fixed Start/Half Special assignments (<a
+phased-boss designation and fixed Start/Cornered Special assignments (<a
 href="#adv-eligibility-fixed-designation">§9.1</a>). Designate at
 most one phased boss per side; designation adds no Grit or Woe.</p></li>
-<li><p>Add up Grit across the side. Apply Ambush (+2 when eligible) and
-other flat setup modifiers at full value, then a minimum of 1, then
-opposing Superiority. Determine both sides’ adjusted totals before
-resolving setup. If only one is 0, its opponent wins at no cost within
-stakes; if both are 0, resolve mutual defeat. Neither outcome activates
-phases or proceeds to scripting. Record the original adjusted starting
-Disposition for recovery limits and compromise; don’t divide Grit or add
-an already included setting bonus again.</p></li>
+<li><p>Work out the side’s starting Disposition:</p>
+<ol>
+<li><p>Find each participant’s value for this conflict type: 2 × Grit if
+it’s strong in it, half Grit rounded up if it’s poor in it, or Grit for
+any other type. Use the highest value on the side.</p></li>
+<li><p>Add 1 for each other participant. A minion group is one
+participant.</p></li>
+<li><p>Add 1 for each power tag relevant to this conflict on the
+participant whose value you used. If two are level, the GM chooses which
+one to use.</p></li>
+<li><p>Apply Ambush (+2 when eligible) and other flat setup modifiers,
+then a minimum of 1, then opposing Superiority.</p></li>
+</ol>
+<p>Work out both sides’ adjusted totals before you resolve setup. If
+only one is 0, its opponent wins at no cost within the stakes. If both
+are 0, resolve a mutual defeat. Neither result starts scripting or
+activates phases. Record the adjusted starting Disposition for the
+recovery cap and compromise. Don’t add a setting bonus that the listed
+Grit already includes.</p></li>
 <li><p>Use the current session Woe pool. At session start, initialize it
 to 2 Woe per PC. Add this encounter’s Difficulty extras and eligible
 introduction Woe once; count campaign introduction Woe only once. Don’t
@@ -765,6 +844,11 @@ refill merely because a conflict begins.</p></li>
 eligible participant to each action. A minion group is one participant,
 not one actor per Body.</p></li>
 </ol>
+<p><em>Example:</em> a Bounty Veteran and a Hired Gun face the party in
+a Fight. The Veteran is strong in a Fight, so his value is 10. The Hired
+Gun adds 1. Two of the Veteran’s tags are relevant, <em>silver-and-wood
+shot</em> and <em>twenty years of hunts</em>, for +2. Their side starts
+at 13.</p>
 <h3 id="adv-scripting">6.2 Scripting</h3>
 <p>Each exchange is three volleys. Commit three actions and their actors
 before the first reveal (Core Rules <a
@@ -783,9 +867,11 @@ mandatory scripts.</p></li>
 <li><p>Show the Tell before the Best action; telegraph an opening action
 before its reveal.</p></li>
 <li><p>Update rotation when a participant leaves or becomes unable to
-act. An unsuitable or unperformable assigned action grants no free actor
-replacement; normal script changes retain the assigned actor unless an
-explicit ability permits reassignment.</p></li>
+act. A boss side has its own turn rule (<a
+href="#adv-bosses-escorts">§9.2</a>). An unsuitable or
+unperformable assigned action grants no free actor replacement; normal
+script changes retain the assigned actor unless an explicit ability
+permits reassignment.</p></li>
 <li><p>Disarm disables the named asset, not automatically an action
 category. If another plausible approach remains, the assigned actor may
 use it; switching gear doesn’t change the script. Otherwise the action
@@ -811,7 +897,7 @@ href="#adv-woe-economy">§6.4</a>).</p></li>
 before final settlement (<a href="#adv-last-stand">§7.1</a>). For
 a phased boss, check thresholds only after removal and victory are
 determined and the conflict continues without pending defeat (<a
-href="#adv-phase-checks-benefit-timing">§9.4</a>). Use <a
+href="#adv-phase-checks-benefit-timing">§9.5</a>). Use <a
 href="#adv-shared-special-timing">§7.7</a> for shared timing and
 <a href="#adv-fail-safe">§§7.2</a>–<a
 href="#adv-deferred-special-injuries">7.3</a> for Special
@@ -846,9 +932,8 @@ href="../core-rules/#core-costs-failures-complications">§10.8</a>).</p>
 </tr>
 <tr>
 <td><p>Reinforcements</p></td>
-<td><p>Listed named-reserve package (<a
-href="#adv-howl">§§7.13</a>–<a
-href="#adv-caller-specific-reserve-packages">7.15</a>)</p></td>
+<td><p>1–3 by Rank (<a
+href="#adv-reinforcements">§6.5</a>)</p></td>
 </tr>
 <tr>
 <td><p>Change an unrevealed scripted action before reveal</p></td>
@@ -885,23 +970,26 @@ href="../core-rules/#core-doubles">§2.6</a>). These permissions grant ordinary
 NPCs no Effort, narrative Resistance or generic Woe-to-Power
 purchase.</p>
 <h3 id="adv-reinforcements">6.5 Reinforcements</h3>
-<p>Reinforcements add their listed Grit to current shared Disposition
-only, even above the original adjusted starting value. They don’t raise
-starting Disposition, the normal recovery cap or the compromise
-reference (Core Rules <a
+<p>A reinforcement adds 1 to current shared Disposition only, even above
+the original adjusted starting value. Calling one costs 1 Woe for a
+minion group or Minor, 2 for Established, and 3 for Great or Paramount.
+Reinforcements don’t raise starting Disposition, the normal recovery cap
+or the compromise reference (Core Rules <a
 href="../core-rules/#core-shared-disposition-participation">§10.10</a>, <a
 href="../core-rules/#core-compromise">§10.14</a>). Defend and other recovery
 restore only up to the original start unless explicitly overridden. At
 or above the cap, restore nothing and don’t remove an existing excess;
-other permitted Defend purchases remain available. Removal subtracts no
-Grit. Joining participants enter continuous rotation under Core Rules <a
+other permitted Defend purchases remain available. Removal subtracts
+nothing, except on a boss side, where a reinforcement joins as an escort
+with its own share (<a href="#adv-bosses-escorts">§9.2</a>).
+Joining participants enter continuous rotation under Core Rules <a
 href="../core-rules/#core-scripting-volleys">§10.5</a> arrival grants no extra
 scripted action, free actor reassignment or setup recalculation. Only a
 genuinely new conflict establishes a new start. Boss phase references
 and thresholds remain fixed (<a
-href="#adv-setup-fixed-thresholds">§9.2</a>). During a Last Stand
-volley, reinforcement arrival remains legal under its own timing, but
-its Grit can’t raise the pending-defeat side above 0 (<a
+href="#adv-setup-fixed-thresholds">§9.3</a>). During a Last Stand
+volley, reinforcement arrival remains legal under its own timing, but it
+can’t raise the pending-defeat side above 0 (<a
 href="#adv-last-stand">§7.1</a>).</p>
 <p>Before setup record a side-wide roster with named cards and available
 copies. Each caller uses only its listed package. Check prerequisites
@@ -936,13 +1024,14 @@ settlement, not retroactive reinforcement or automatic reopening. Don’t
 reset reserves to resume the same contest as a fresh conflict. Establish
 any genuinely new conflict’s reserve availability through its setup.</p>
 <h3 id="adv-minion-bodies">6.6 Minion Bodies</h3>
-<p>Minion groups have Bodies (3–6) instead of Shrugs. Each successful
-Attack outside a conflict drops 1 Body. Extra Power spent on Extra Feat
-drops another. At half Bodies or fewer, ratings drop by 1. At zero, the
-group is gone. Morale usually ends it sooner. Ordinary conflict
-Disposition loss removes no Bodies and doesn’t deplete an individual
-Grit share. A group represented by one entry is one participant for
-rotation and area-effect loss bonuses.</p>
+<p>Minion groups have Bodies (3–6) instead of Shrugs. Bodies don’t
+change a group’s Grit or its starting ratings: a group of 3 and a group
+of 6 use the same card. Each successful Attack outside a conflict drops
+1 Body. Extra Power spent on Extra Feat drops another. At half Bodies or
+fewer, ratings drop by 1. At zero, the group is gone. Morale usually
+ends it sooner. Ordinary conflict Disposition loss removes no Bodies and
+doesn’t deplete an individual Grit share. A group represented by one
+entry is one participant for rotation and area-effect loss bonuses.</p>
 <h3 id="adv-when-adversaries-win-lose">6.7 When Adversaries Win Or
 Lose</h3>
 <ul>
@@ -952,9 +1041,10 @@ before checking victory. An eligible Last Stand may postpone defeat at 0
 for one final volley (<a href="#adv-last-stand">§7.1</a>); finish
 that extension before finishing procedures or settlement. Defeat isn’t
 automatic death or injury; outcomes stay within intent and stakes.
-Removal subtracts no Disposition. If both sides are defeated in the same
-volley, or both start at 0 after Superiority, use mutual defeat, not a
-winner’s compromise (Core Rules <a
+Removal subtracts no Disposition, except on a boss side (<a
+href="#adv-bosses-escorts">§9.2</a>). If both sides are defeated
+in the same volley, or both start at 0 after Superiority, use mutual
+defeat, not a winner’s compromise (Core Rules <a
 href="../core-rules/#core-superiority">§10.3</a>, <a
 href="../core-rules/#core-defeat-mutual-defeat-concession">§10.13</a>).
 Simultaneous setup defeat scripts no exchanges and doesn’t itself
@@ -1002,7 +1092,7 @@ tick.</p></li>
 <li><p><strong>Passive opposition.</strong> Difficulty = 14 + the
 adversary’s relevant rating. A Minor’s Defend (Fair +1) gives 15; an
 Established Steward’s Defend (+4) gives 18. This outside-conflict
-procedure doesn’t replace Standard 15 + Guard for independent conflict
+procedure doesn’t replace Standard 15 for independent conflict
 tests.</p></li>
 <li><p><strong>Active opposition.</strong> Roll versus: 2d12 +
 rating.</p></li>
@@ -1038,8 +1128,8 @@ defeat. A Taken Out or otherwise unable bearer can’t activate it.
 Exclude setup defeat, mutual defeat and defeat solely because nobody can
 continue.</p>
 <p>For a designated phased boss, Last Stand must already have unlocked
-at Half and become usable from a subsequent volley (<a
-href="#adv-special-ownership-availability-revelation">§9.3</a>).
+at Cornered and become usable from a subsequent volley (<a
+href="#adv-special-ownership-availability-revelation">§9.4</a>).
 Reaching 0 doesn’t unlock it retroactively. Non-phased bearers follow
 their own availability rules.</p>
 <p><strong>One final volley.</strong> Postpone defeat, finishing
@@ -1054,7 +1144,7 @@ an unrevealed action retains the normal cost and assigned actor; Last
 Stand grants no free change or reassignment. An unperformable action has
 no free replacement.</p>
 <p><strong>Defeat stays pending.</strong> The activating side remains at
-0 shared Disposition. Defend, reinforcement Grit and other Disposition
+0 shared Disposition. Defend, reinforcements and other Disposition
 recovery can’t raise it during this volley or cancel its pending defeat.
 This restriction doesn’t prevent otherwise legal supplementary
 purchases, status healing or other explicit effects. Reinforcements may
@@ -1089,7 +1179,7 @@ deferred application under <a
 href="#adv-deferred-special-injuries">§7.3</a>. It costs 3 Woe and
 must already be unlocked and usable. A phased boss’s defeat-triggered
 unlock follows <a
-href="#adv-special-ownership-availability-revelation">§9.3</a>
+href="#adv-special-ownership-availability-revelation">§9.4</a>
 final defeat can’t supply a missed unlock.</p>
 <p><strong>Trigger and participation.</strong> After the deciding volley
 and any Last Stand extension, determine the final outcome. When its side
@@ -1232,7 +1322,8 @@ assigned scripted action, including Success with Complication, it may
 spend 1 Woe to choose one:</p>
 <ul>
 <li><p>Restore up to 2 of its side’s shared Disposition, up to its
-original adjusted starting Disposition.</p></li>
+original adjusted starting Disposition. On a boss side, restore shares
+in order (<a href="#adv-bosses-escorts">§9.2</a>).</p></li>
 <li><p>Remove up to 2 tiers from one existing physical status on that
 guardian that its repair systems can address.</p></li>
 </ul>
@@ -1311,7 +1402,7 @@ Lockdown exception.</p></li>
 Stand before final settlement. If the conflict ends, perform no further
 phase checks or arrivals.</p></li>
 <li><p>If the conflict continues and an ordinary phase check is
-permitted, check phases before reinforcement Grit. Preserve
+permitted, check phases before reinforcements arrive. Preserve
 pending-defeat restrictions.</p></li>
 <li><p>At an eligible exchange end, process committed arrivals under
 their listed procedures and explicit recovery prohibitions, including
@@ -1414,10 +1505,11 @@ the declared route or prevent departure. All other requirements remain.
 Bolt otherwise can’t cancel, interrupt or protect against the opposing
 action.</p>
 <p>Remove the bearer from participation without subtracting Grit or
-Disposition. Update rotation normally; no replacement actor,
-reassignment or extra action. Continue if allies can pursue the
-objective; otherwise resolve defeat. Departure doesn’t cancel defeat at
-0.</p>
+Disposition, except on a boss side, where the bearer’s share is struck
+(<a href="#adv-bosses-escorts">§9.2</a>). Update rotation
+normally; no replacement actor, reassignment or extra action. Continue
+if allies can pursue the objective; otherwise resolve defeat. Departure
+doesn’t cancel defeat at 0.</p>
 <p>Bolt can’t activate or spend Woe to bypass an unresolved objective
 specifically contesting the bearer’s escape, pursuit or capture; use
 outcome or accepted concession. No teleportation, passage through
@@ -1426,7 +1518,7 @@ from later pursuit, protected-payment cancellation or reopening
 settlement. No separate use limit; departure grants no permission to
 return.</p>
 <h3 id="adv-howl">7.13 Howl</h3>
-<p>While able to participate, spend 2 Woe during the action-free call
+<p>While able to participate, spend 1 Woe during the action-free call
 window (<a href="#adv-reinforcements">§6.5</a>) and give an
 audible howl to call the side’s single reserve Hound Pack. It must be
 within plausible calling distance, hear the call and have a usable
@@ -1466,24 +1558,24 @@ action or Power; no separate use limit beyond reserve availability.</p>
 <h3 id="adv-caller-specific-reserve-packages">7.15 Caller-Specific
 Reserve Packages</h3>
 <p><strong>Bounty Veteran — Call for Help.</strong> While able to
-participate, spend 2 Woe per activation during <a
+participate, spend 1 Woe per activation during <a
 href="#adv-reinforcements">§6.5</a>’s call window to commit one of
 the side’s two Hired Guns. No action or Power. Multiple activations in
 one exchange are allowed with full payment and a separate available copy
-each; both cost 4 Woe. Arrive at current exchange end if the conflict
+each; both cost 2 Woe. Arrive at current exchange end if the conflict
 continues, even if the Veteran has since become unable to participate.
 Apply <a href="#adv-reinforcements">§§6.5</a> and <a
 href="#adv-shared-special-timing">7.7</a>. Add no unlisted
 communication or route requirement to this package.</p>
 <p><strong>Iron Marshal — Call for Help.</strong> While able to
-participate and the Special is unlocked and usable, spend 2 Woe per
+participate and the Special is unlocked and usable, spend 1 Woe per
 activation during <a href="#adv-reinforcements">§6.5</a>’s call
 window to issue an audible order or transmit a command to one of the
 side’s two House Guard Bands. Each is a Raider Band reskin with
 unchanged statistics and abilities. It must receive the order, be able
 to respond and have a usable route. Check before payment; commit
 immediately. Multiple activations in one exchange require separate
-available copies and full payment; both cost 4 Woe. No action or
+available copies and full payment; both cost 2 Woe. No action or
 Power.</p>
 <p>Arrive at current exchange end if the conflict continues and a usable
 route exists. Route blockage after payment retains commitment and delays
@@ -1512,10 +1604,10 @@ alt="Raiders on horseback charging through smoke toward a palisade." /></p>
 <p>Eight generic cards, including the named Hired Gun reserve card.
 Reskin freely. Ratings follow the Rank table.</p>
 <div class="rb-statblock">
-<p><strong>RAIDER BAND</strong> · Threat 3<br />
+<p><strong>RAIDER BAND</strong> · Grit 3<br />
 <em>Human · Minion group (4 Bodies) · Shooter</em><br />
-Grit 3 · Guard +0 · Bodies 4 · Armour 0<br />
-Attack +2 · Defend +0 · Feint −2 · Maneuver +0 · Other +0<br />
+Strong in: Fight 6 · Poor in: Argument 2 · Bodies 4 · Armour 0<br />
+Attack +2 · Defend +1 · Feint −1 · Maneuver +1 · Other +1<br />
 Harm: wounded (carbines)<br />
 Power: plenty of bullets, know the ground · Weakness: break and
 run<br />
@@ -1525,10 +1617,10 @@ Tell: hats come off as rifles shoulder.<br />
 Wants: the strongbox, no heroics.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>HOUND PACK</strong> · Threat 3<br />
+<p><strong>HOUND PACK</strong> · Grit 3<br />
 <em>Beast · Minion group (5 Bodies) · Skirmisher</em><br />
-Grit 3 · Guard +0 · Bodies 5 · Armour 0<br />
-Attack +0 · Defend +0 · Feint — · Maneuver +2 · Other +0 (Notice
+Strong in: Chase 6 · Poor in: Battle 2 · Bodies 5 · Armour 0<br />
+Attack +1 · Defend +1 · Feint — · Maneuver +2 · Other +1 (Notice
 +2)<br />
 Harm: wounded (bites)<br />
 Power: noses for blood, run as a pack · Weakness: fears fire<br />
@@ -1539,11 +1631,11 @@ Tell: the circling tightens.<br />
 Wants: drive the prey toward the den.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>KNIFE IN THE DARK</strong> · Threat 3<br />
+<p><strong>KNIFE IN THE DARK</strong> · Grit 3<br />
 <em>Human · Minor · Trickster</em><br />
-Grit 3 · Guard +0 · Shrugs 0 · Armour 0<br />
-Attack +1 · Defend −1 · Feint +3 · Maneuver +1 · Other +1 (Stealth
-+3)<br />
+Strong in: Infiltration 6 · Poor in: Fight 2 · Shrugs 0 · Armour 0<br />
+Attack +1 · Defend −1 · Feint +2 · Maneuver +1 · Other +1 (Stealth
++2)<br />
 Harm: wounded (paired knives)<br />
 Power: one with the shadows, a knife for every hand · Weakness: the oath
 before my life<br />
@@ -1553,26 +1645,27 @@ Tell: the nearest lamp gutters.<br />
 Wants: no witnesses.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>BOUNTY VETERAN</strong> · Threat 5<br />
+<p><strong>BOUNTY VETERAN</strong> · Grit 5<br />
 <em>Human · Established · Brute</em><br />
-Grit 5 · Guard +1 · Shrugs 1 · Armour 1 (oilskin and mail)<br />
+Strong in: Fight 10 · Poor in: Negotiation 3 · Shrugs 1 · Armour 1
+(oilskin and mail)<br />
 Attack +4 · Defend +2 · Feint +0 · Maneuver +2 · Other +2<br />
 Harm: wounded (silver-and-wood shotgun), +1 tier from Heavy Hitter
 outside conflicts<br />
 Power: silver-and-wood shot, twenty years of hunts, a veteran hunter’s
 reputation · Weakness: greedy for the bounty<br />
 Kind: Morale; can be bargained with. Role: Heavy Hitter.<br />
-Specials: Last Stand (2), Call for Help (2 per Hired Gun; two named
+Specials: Last Stand (2), Call for Help (1 per Hired Gun; two named
 reserve copies; <a
 href="#adv-caller-specific-reserve-packages">§7.15</a>).<br />
 Tell: he thumbs back both hammers.<br />
 Wants: the bounty, and the credit.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>HIRED GUN</strong> · Threat 3<br />
+<p><strong>HIRED GUN</strong> · Grit 3<br />
 <em>Human · Minor · Shooter</em><br />
-Grit 3 · Guard +0 · Shrugs 0 · Armour 0<br />
-Attack +3 · Defend +1 · Feint −1 · Maneuver +1 · Other +1<br />
+Strong in: Fight 6 · Poor in: Negotiation 2 · Shrugs 0 · Armour 0<br />
+Attack +2 · Defend +1 · Feint −1 · Maneuver +1 · Other +1<br />
 Harm: wounded (carbine)<br />
 Power: steady aim, reliable carbine · Weakness: not paid to die<br />
 Kind: Morale; can be bargained with. Role: Dead Aim.<br />
@@ -1583,9 +1676,9 @@ shoulder.<br />
 Wants: collect their pay and leave alive.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>HEDGE ADEPT</strong> · Threat 5<br />
+<p><strong>HEDGE ADEPT</strong> · Grit 5<br />
 <em>Human · Established · Controller</em><br />
-Grit 5 · Guard +1 · Shrugs 1 · Armour 0<br />
+Strong in: Spirit Duel 10 · Poor in: Fight 3 · Shrugs 1 · Armour 0<br />
 Attack +0 · Defend +2 · Feint +2 · Maneuver +4 · Other +2 (Lore
 +4)<br />
 Harm: wounded or shaken (rite)<br />
@@ -1597,9 +1690,10 @@ Tell: he straightens his cuffs.<br />
 Wants: finish the rite before dawn.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>GATE WARDEN</strong> · Threat 5<br />
+<p><strong>GATE WARDEN</strong> · Grit 5<br />
 <em>Guardian · Established · Bulwark</em><br />
-Grit 5 · Guard +1 · Shrugs 1 · Armour 1<br />
+Strong in: Infiltration 10 · Poor in: Hack / Netwar 3 · Shrugs 1 ·
+Armour 1<br />
 Attack +2 · Defend +4 · Feint +0 · Maneuver +2 · Other +2 (Tech
 +4)<br />
 Harm: wounded (shock-baton)<br />
@@ -1611,16 +1705,17 @@ Tell: “Please remain where you are.”<br />
 Wants: guests kept safe, intruders out.</p>
 </div>
 <div class="rb-statblock">
-<p><strong>THE IRON MARSHAL</strong> · Threat 8<br />
+<p><strong>THE IRON MARSHAL</strong> · Grit 8<br />
 <em>Human · Great · Leader · Boss</em><br />
-Grit 8 · Guard +2 · Shrugs 2 · Armour 1 (house mail)<br />
+Strong in: Battle 16, Fight 16 · Poor in: Argument 4 · Shrugs 2 · Armour
+1 (house mail)<br />
 Attack +3 · Defend +6 · Feint +1 · Maneuver +3 · Other +3<br />
 Harm: wounded (old-world sabre)<br />
 Power: remembers the founding, a hundred sworn swords, the house is
 armed, never loses a flank · Weakness: proud beyond reason, believes the
 old stories<br />
 Kind: Morale. Role: Command.<br />
-Specials: Call for Help (2 per House Guard Band; two named reserve
+Specials: Call for Help (1 per House Guard Band; two named reserve
 copies; <a
 href="#adv-caller-specific-reserve-packages">§7.15</a>), Covering
 Move (1), Last Stand (2).<br />
@@ -1635,31 +1730,81 @@ calling reinforcements still requires its listed cost and procedure.
 (Playtest Value)</p>
 <h3 id="adv-eligibility-fixed-designation">9.1 Eligibility and Fixed
 Designation</h3>
-<p>When preparing an adversary, the GM may mark a Great or Paramount
-adversary as a <strong>Phased Boss</strong>. Rank and the Leader role
-don’t grant phases automatically. Before calculating starting
-Disposition, designate at most one eligible phased boss per side and
-record the designation on its card or conflict record. A side may have
-none. Don’t add, transfer or replace a designation after setup,
+<p>When preparing an adversary, the GM may mark an Established, Great or
+Paramount adversary as a <strong>Phased Boss</strong>. Rank and the
+Leader role don’t grant phases automatically. Before calculating
+starting Disposition, designate at most one eligible phased boss per
+side and record the designation on its card or conflict record. A side
+may have none. Don’t add, transfer or replace a designation after setup,
 including through reinforcement arrival or removal.</p>
-<p>Minion groups, Minor and Established adversaries require an explicit
-eligibility exception. A full-PC rival requires an explicit
-phase-capable entry; fictional importance alone doesn’t qualify it.
-Other adversaries retain their own ratings, Role traits and Specials but
-gain no phase benefit unless expressly included. Don’t split a
-coordinated side merely to obtain more phase systems; separate sides
-need genuinely distinct objectives and independent participation.</p>
-<p>Designation alone adds no Grit, starting Disposition, Threat, Woe,
-turn, script change, reinforcement or unlisted Special, and grants no
-immunity to defeat or finishing procedures. Encounter cost and phase
-bonuses are (Playtest Value).</p>
-<h3 id="adv-setup-fixed-thresholds">9.2 Setup and Fixed Thresholds</h3>
+<p>Minion groups and Minor adversaries require an explicit eligibility
+exception. A full-PC rival requires an explicit phase-capable entry;
+fictional importance alone doesn’t qualify it. Other adversaries retain
+their own ratings, Role traits and Specials but gain no phase benefit
+unless expressly included. Don’t split a coordinated side merely to
+obtain more phase systems; separate sides need genuinely distinct
+objectives and independent participation.</p>
+<p>Designation switches on shares and escorts (<a
+href="#adv-bosses-escorts">§9.2</a>) as well as phases. It adds no
+Grit, starting Disposition, Woe, turn, script change, reinforcement or
+unlisted Special, and grants no immunity to defeat or finishing
+procedures. Encounter cost and phase bonuses are (Playtest Value).</p>
+<h3 id="adv-bosses-escorts">9.2 Bosses and Escorts</h3>
+<p>A side with a Phased Boss divides its Disposition into
+<strong>shares</strong>. Its other participants are
+<strong>escorts</strong>. A minion group is one escort. PCs, and
+adversary sides without a boss, keep one shared total.</p>
+<p><strong>Split.</strong> Set shares after Superiority.</p>
+<ul>
+<li><p>Escorts share what’s left after the boss takes at least half the
+total, rounded up.</p></li>
+<li><p>No escort holds more than 2. The boss holds everything
+else.</p></li>
+<li><p>When points don’t divide evenly, give each escort 1 first, then
+hand out second points.</p></li>
+<li><p>An escort with no share sits out and counts as cleared. It still
+counts toward the starting total.</p></li>
+</ul>
+<p><strong>Loss.</strong> Loss comes off escorts first, then the boss.
+An escort at 0 is <strong>cleared</strong> and leaves the rotation.</p>
+<p><strong>Taken Out and exits.</strong> When a boss or escort is Taken
+Out, strike its remaining share from the side’s Disposition. This
+applies to any exit, including withdrawal and Bolt. A Taken Out escort
+counts as cleared, and Defend and Self-Repair can’t bring it back. If
+another rule returns a boss or escort, struck points don’t come back
+unless that rule says so.</p>
+<p><strong>Boss turns.</strong> The boss can always act once per
+exchange, even if rotation would say otherwise. While an escort stands,
+it can’t act in two volleys in a row. Alone, it acts every volley.</p>
+<p><strong>Scripted actions.</strong> A cleared escort’s scripted action
+passes to another participant eligible under rotation. If there’s none,
+the action is lost. A participant Taken Out by a status still loses its
+action.</p>
+<p><strong>Help.</strong> Escorts give the boss no free bonus dice. The
+GM buys dice with Woe.</p>
+<p><strong>Recovery.</strong> Defend and Self-Repair restore the acting
+participant first, then others one at a time, each up to its starting
+share. A cleared escort restored to 1 or more returns.</p>
+<p><strong>Area Attack or Feint.</strong> Work out loss as usual (Core
+Rules <a href="../core-rules/#core-area-effects">§10.17</a>). Take it from the
+escorts the attack reached, then other escorts, then the boss.</p>
+<p><strong>Reinforcements.</strong> A reinforcement joins as an escort
+with its own 1-point share, restorable to 1. The boss’s share,
+thresholds and recovery cap don’t change.</p>
+<p><strong>Defences.</strong> Interpose redirects statuses only. Hold
+the Line reduces the side’s total loss by 1 before you apply shares. A
+cleared participant can use neither. Last Stand still triggers when the
+side’s total is 0.</p>
+<p><em>Example:</em> a side starts at 14 with a boss and two escorts.
+The boss holds 10 and each escort holds 2. A loss of 3 clears one escort
+and takes 1 from the other.</p>
+<h3 id="adv-setup-fixed-thresholds">9.3 Setup and Fixed Thresholds</h3>
 <p>If setup ends in overwhelming preparation or simultaneous setup
 defeat, activate no phases. Otherwise record the boss side’s adjusted
 starting Disposition after all modifiers and Superiority as the
-<strong>phase reference</strong>. Record Half as half that value rounded
-down, and Desperate as one third rounded down. There is no minimum
-threshold.</p>
+<strong>phase reference</strong>. Record Cornered as half that value
+rounded down, and Desperate as one third rounded down. There is no
+minimum threshold.</p>
 <p>The reference and thresholds stay fixed for this conflict. Recovery,
 reinforcements, removal and lawful return don’t recalculate them.
 Changing location, tactics or conflict type in the same unresolved
@@ -1667,9 +1812,9 @@ struggle doesn’t reset them.</p>
 <p>A reference of 1 gives thresholds 0 and 0; a reference of 2 gives 1
 and 0; a reference of 3 gives 1 and 1. A threshold at 0 normally can’t
 activate before defeat. If both thresholds are met at one eligible
-check, record Half first, then Desperate, with no intervening action
+check, record Cornered first, then Desperate, with no intervening action
 window. Phase designation doesn’t guarantee that every phase occurs.</p>
-<h3 id="adv-special-ownership-availability-revelation">9.3 Special
+<h3 id="adv-special-ownership-availability-revelation">9.4 Special
 Ownership, Availability and Revelation</h3>
 <p>Owned means listed on the card. Available means its phase and other
 prerequisites permit use. Revealed means the players have learned about
@@ -1679,7 +1824,7 @@ Special without unlocking it.</p>
 automatically to every adversary on its side or to ordinary non-phased
 adversaries.</p>
 <p>Ordinary activated Specials are <strong>phase-locked</strong>. Record
-each one’s Start or Half assignment before calculating starting
+each one’s Start or Cornered assignment before calculating starting
 Disposition; assignments stay fixed, regardless of setup results,
 scripts or changing circumstances.</p>
 <table>
@@ -1687,7 +1832,7 @@ scripts or changing circumstances.</p>
 <tr>
 <th><p>Ordinary Specials</p></th>
 <th><p>Start</p></th>
-<th><p>New at Half</p></th>
+<th><p>New at Cornered</p></th>
 </tr>
 </thead>
 <tbody>
@@ -1717,20 +1862,21 @@ scripts or changing circumstances.</p>
 defeat-triggered Specials use the separate schedule below. All count
 toward the card’s normal Special limit unless an existing rule expressly
 excludes them; phase eligibility adds no slots. All table-allocated
-ordinary Specials are unlocked after Half. Desperate grants no
+ordinary Specials are unlocked after Cornered. Desperate grants no
 additional Special unlock.</p>
 <ul>
 <li><p><strong>Start:</strong> Start-assigned ordinary Specials are
 available when the conflict proceeds beyond setup. Passive Specials
 operate from Start under their own listed conditions.</p></li>
-<li><p><strong>Half:</strong> Half-assigned ordinary Specials unlock;
-defeat-triggered Specials unlock and are revealed. They become usable
-from the next volley, including a later volley in the same exchange.
-After volley 3, that means the next exchange’s first volley.</p></li>
+<li><p><strong>Cornered:</strong> Cornered-assigned ordinary Specials
+unlock; defeat-triggered Specials unlock and are revealed. They become
+usable from the next volley, including a later volley in the same
+exchange. After volley 3, that means the next exchange’s first
+volley.</p></li>
 <li><p><strong>Missed defeat triggers:</strong> a defeat-triggered
 Special can’t trigger before it is unlocked and usable, including on a
-defeat during the volley that would otherwise qualify for Half. Don’t
-unlock after the conflict ends or claim a passed trigger
+defeat during the volley that would otherwise qualify for Cornered.
+Don’t unlock after the conflict ends or claim a passed trigger
 retroactively.</p></li>
 </ul>
 <p>Unlocking or revelation isn’t activation. Normal trigger, action
@@ -1738,8 +1884,8 @@ requirement, declaration timing, Woe cost, targets, fictional permission
 and participation restrictions remain. The committed action must still
 permit use. There is no extra turn, free script change, actor
 reassignment or automatic permission to act while Taken Out.</p>
-<p>Half unlocks an <strong>owned</strong> reinforcement option only; it
-grants no new Special, automatic arrival, free cost or alternative
+<p>Cornered unlocks an <strong>owned</strong> reinforcement option only;
+it grants no new Special, automatic arrival, free cost or alternative
 arrival procedure. Apply <a href="#adv-reinforcements">§6.5</a>
 for Disposition accounting. Availability doesn’t activate a Special or
 bypass its procedure: Last Stand uses <a
@@ -1747,7 +1893,7 @@ href="#adv-last-stand">§7.1</a>, Fail-safe uses <a
 href="#adv-fail-safe">§7.2</a>, and deferred Specials use <a
 href="#adv-deferred-special-injuries">§7.3</a> when their entries
 explicitly refer to it.</p>
-<h3 id="adv-phase-checks-benefit-timing">9.4 Phase Checks and Benefit
+<h3 id="adv-phase-checks-benefit-timing">9.5 Phase Checks and Benefit
 Timing</h3>
 <p>Complete the volley’s actions, including independent actions and any
 expressly permitted effects that must resolve before victory. Then
@@ -1755,6 +1901,9 @@ determine removal, victory or mutual defeat. Only if the conflict
 continues and the designated boss remains able to participate, compare
 current shared Disposition with each unactivated threshold. Activate
 every eligible phase whose threshold is met.</p>
+<p><strong>Cornered</strong> also activates when every escort has been
+cleared, whatever the total. A boss that started without escorts uses
+only the half threshold.</p>
 <p>Use the <strong>final total</strong> at that check, not the lowest
 total reached during the volley. Crossing a threshold and recovering
 above it before the check grants no activation or pending entitlement.
@@ -1779,7 +1928,7 @@ together, their benefits begin together next volley.</p>
 operate under their own conditions. Show a clear Tell.</p></td>
 </tr>
 <tr>
-<td><p>Half</p></td>
+<td><p>Cornered</p></td>
 <td><p>Unlock the assigned ordinary and defeat-triggered Specials under
 the schedule above. Owned reinforcement options retain normal costs and
 timing. Grant no duplicate Command bonus.</p></td>
@@ -1793,7 +1942,7 @@ follows automatically.</p></td>
 </tr>
 </tbody>
 </table>
-<h3 id="adv-desperate-rating-precedence">9.5 Desperate Rating
+<h3 id="adv-desperate-rating-precedence">9.6 Desperate Rating
 Precedence</h3>
 <p>Before setup, record one available Attack, Feint or Maneuver category
 for Desperate. Add +2 there while active; keep the choice fixed. Without
@@ -1811,7 +1960,7 @@ changing ratings doesn’t move it unless it expressly changes the phase
 designation. These changes affect the designated boss only and grant no
 additional Power, automatic success, harmful-status permission or
 action.</p>
-<h3 id="adv-participation-suspension-lawful-return">9.6 Participation,
+<h3 id="adv-participation-suspension-lawful-return">9.7 Participation,
 Suspension and Lawful Return</h3>
 <p>Check phases only while the designated boss remains able to
 participate. When it becomes unable to participate, keep its
@@ -1831,13 +1980,13 @@ conflict ends can’t reopen it or activate a phase retroactively.</p>
 <p>Command applies only while its Leader remains able to participate;
 phases neither restore nor duplicate it. Passive Specials follow their
 own conditions: Start availability doesn’t make them dependent on a
-Half/Desperate rating benefit or override their participation
+Cornered/Desperate rating benefit or override their participation
 restrictions. A Special expressly allowed to trigger while its owner is
 unavailable uses that permission only if already unlocked and usable;
 any Last Stand or Fail-safe use must still meet <a
 href="#adv-last-stand">§§7.1</a>–<a
 href="#adv-fail-safe">7.2</a>.</p>
-<h3 id="adv-recovery-outcome-references">9.7 Recovery and Outcome
+<h3 id="adv-recovery-outcome-references">9.8 Recovery and Outcome
 References</h3>
 <p>Starting Disposition remains the normal recovery cap and compromise
 reference; reinforcements increase current Disposition only (<a
@@ -1849,43 +1998,43 @@ href="#adv-last-stand">§§7.1</a>–<a
 href="#adv-deferred-special-injuries">7.3</a> for defeat-triggered
 Specials and deferred injuries; phase availability grants no further
 exception.</p>
-<h3 id="adv-example-exchange">9.8 Example Exchange</h3>
-<p>Party of three. Opposition: Bounty Veteran (5), Knife in the Dark (3)
-and a Hound Pack (3), Threat 11. This matches the legacy P = 11 budget
-for three PCs, not a guaranteed Standard matchup under current setup. In
-this example the PCs have noticed the Knife, so Ambush doesn’t apply;
-there are no other setup modifiers or Superiority. The opposition
-records starting shared Disposition 11. Its Woe pool is 6.</p>
+<h3 id="adv-example-exchange">9.9 Example Exchange</h3>
+<p>Party of three. Opposition: the Bounty Veteran (Phased Boss), a Knife
+in the Dark and a Hound Pack. In a Fight their side starts at 14: the
+Veteran’s 10, +1 for each escort and +2 for his relevant tags. Three PCs
+expect 8, so this is Deadly. The GM has 10 Woe: 6, plus 4 for Deadly.
+The PCs have noticed the Knife, so Ambush doesn’t apply, and there’s no
+Superiority.</p>
+<p><strong>Shares:</strong> Veteran 10, Knife 2, Hound Pack 2.
+<strong>Cornered</strong> at 7, or when both escorts are cleared.
+<strong>Desperate</strong> at 4.</p>
 <p>Before any reveal, the party commits Attack, Defend, Defend, assigned
 to three eligible PCs in rotation. The opposition commits Pack Maneuver,
-Knife Feint, Veteran Attack in that order.</p>
+Knife Feint, Veteran Attack.</p>
 <ul>
 <li><p>Volley 1: Attack versus Maneuver is versus. The Pack spends 1 Woe
-on a bonus die and wins by 2, generating 2 Power. It buys Impede (1) and
-Gain Position (1). Hit and Run also removes 1 shared PC Disposition.
-Impede applies to the party’s next scripted action, not necessarily the
-PC who just acted. Telegraph the Knife’s next action with the guttering
+on a bonus die (9 left) and wins by 2, generating 2 Power. Only <em>run
+as a pack</em> fits this Maneuver, so the Pack counts one tag. It buys
+Impede (1) and Gain Position (1). Hit and Run also removes 1 shared PC
+Disposition. Telegraph the Knife’s next action with the guttering
 lamp.</p></li>
+<li><p>Volley 2: the Knife’s Feint resolves independently; the party’s
+Defend is trumped and makes no roll. The pending Impede expires unused.
+Gain Position gives the Knife one bonus die. Its successful Feint
+removes committed Power + 1. Telegraph the Veteran thumbing back both
+hammers.</p></li>
+<li><p>Volley 3: the Veteran’s Attack opposes the last PC’s Defend. On
+his first successful Attack this exchange, Heavy Hitter grants +1
+Power.</p></li>
 </ul>
 <ul>
-<li><p>Volley 2: the Knife’s Feint resolves independently; the party’s
-Defend is trumped and makes no roll. The pending Impede expires unused
-on that no-roll action. Gain Position supplies the Knife one bonus die,
-within the normal cap. Its successful Feint removes committed Power + 1
-shared Disposition, without an automatic wound. Telegraph the Veteran
-thumbing back both hammers.</p></li>
-<li><p>Before volley 3 is revealed, the players may spend 2 Weal to
-change their unrevealed action while retaining its assigned actor. The
-GM may likewise pay 3 Woe to change the opposition’s unrevealed action,
-not react to a revealed result. If neither changes, the Veteran’s Attack
-opposes the final PC’s Defend. On the Veteran’s first successful Attack
-this exchange, Heavy Hitter grants +1 Power.</p></li>
-<li><p>If a status or explicit effect Takes Out the Pack, remove it from
-participation without subtracting its 3 Grit from shared Disposition;
-ordinary loss doesn’t individually remove it. Complete any independently
-resolving actions before checking victory. A concession near one third
-of starting Disposition is optional tactical advice, not an automatic
-defeat trigger.</p></li>
+<li><p>Next exchange: a PC’s Attack commits 3 Power and removes 4: the
+Knife’s 2 and the Pack’s 2. Both escorts are cleared, so at the end of
+the volley the Veteran is Cornered, though his side still has 10. Last
+Stand is usable from the next volley.</p></li>
+<li><p>Calling help: between volleys, the Veteran pays 1 Woe to call a
+Hired Gun. It arrives at the end of the exchange, adds 1 Disposition and
+holds that point as an escort.</p></li>
 </ul>
 <div class="rb-art-figure">
 <p><img loading="lazy" src="../art/22-adversaries-part_4.jpg"
@@ -1898,12 +2047,17 @@ alt="A pack of lean hunters circling a lone traveller in the snow." /></p>
 <h2 id="adv-quick-checklist">10. Quick Checklist</h2>
 <ul>
 <li><p>Intent, stakes and exits set before any roll.</p></li>
-<li><p>Budget calibration flagged; mix at least two Roles.</p></li>
+<li><p>Difficulty band checked by comparing starting Disposition; mix at
+least two Roles.</p></li>
 <li><p>Flat setup modifiers counted before Superiority; both adjusted
 totals checked for setup defeat; original starts recorded.</p></li>
 <li><p>Any phased boss and fixed Special assignments recorded before
 setup; fixed thresholds recorded before scripting and available
 non-Defend Desperate category recorded before setup.</p></li>
+<li><p>Boss side: shares set after Superiority; the boss holds at least
+half, escorts up to 2 each; any exit strikes the share.</p></li>
+<li><p>Paramount foe: state its limits before the PCs commit to a goal;
+the goal stays fixed.</p></li>
 <li><p>Three actions and eligible actors committed before reveal;
 continuous rotation tracked.</p></li>
 <li><p>One Tell per adversary, shown before its Best action.</p></li>
@@ -1911,8 +2065,8 @@ continuous rotation tracked.</p></li>
 <li><p>Ordinary Disposition loss kept separate from statuses, pools and
 Bodies.</p></li>
 <li><p>Independent actions finished before victory; only continuing
-conflicts with an eligible boss check phases; benefits begin next
-volley.</p></li>
+conflicts with an eligible boss check phases, including Cornered when
+every escort is cleared; benefits begin next volley.</p></li>
 </ul>
 <ul>
 <li><p>Last Stand: eligible unlocked bearer, 2 Woe, one final volley per
@@ -1926,8 +2080,8 @@ reach; no mutual-defeat or concession trigger.</p></li>
 target per conflict across all sources; each record resolved
 individually after every outcome; imposed injuries remain
 Resistable.</p></li>
-<li><p>Finishing procedures before compromise; reinforcement Grit
-changes current Disposition, not original start or recovery
+<li><p>Finishing procedures before compromise; a reinforcement adds +1
+to current Disposition only, not the original start or recovery
 cap.</p></li>
 <li><p>Concessions negotiated before the next roll; compromise settled
 as one package.</p></li>
