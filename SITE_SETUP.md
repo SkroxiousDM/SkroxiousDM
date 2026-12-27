@@ -15,7 +15,7 @@ Expected production URL: https://skroxiousdm.com/
 - index.md: existing project introduction.
 - projects.md: RPG project overview.
 - rules.md: current manuscript links and online rules.
-- rules/core/: generated core rulebook web edition. Don't edit by hand (see below).
+- rules/core/: forwarding pages to the core rulebook's own site (see below).
 - about.md: creator introduction.
 - blog.md: automatic list of published posts.
 - _posts/: development posts named YYYY-MM-DD-title.md.
@@ -42,9 +42,9 @@ For a curated web edition, add a Markdown page with YAML front matter under camp
 
 ## Core rulebook web edition
 
-rules/core/ is generated in SkroxiousDM/SyntycheSRD by web/build_html.py (Typst to HTML with Pandoc), one page per chapter plus a contents page at /rules/core/. When core rulebook source changes reach main there, its Build core rulebook web edition workflow opens or updates a pull request here from the rulebook-html/update branch. This site's build check runs on that pull request; merge it to publish. Hand edits under rules/core/ are overwritten by the next update, so fix text in the Typst source instead.
+The core rulebook is published at https://syntyche.skroxiousdm.com/ from SkroxiousDM/SyntycheSRD, which has its own GitHub Pages site, layout and copy of the stylesheet. See web/README.md there. rules.md links to it.
 
-The pages use the default layout and the rb- classes in assets/css/rpg.css (sidebars, stat blocks, art notes, chapter navigation). Page content is wrapped in Liquid raw tags, and links between pages are relative, so both the custom domain and a /SkroxiousDM baseurl work. The workflow in the rulebook repository needs a SITE_PUSH_TOKEN secret with Contents and Pull requests read and write access to this repository; see web/README.md there.
+rules/core/ holds one small forwarding page for each old rulebook address. Each keeps the section anchor, so old links still open the right section. Nothing generates these files now.
 
 ## Published downloads
 
