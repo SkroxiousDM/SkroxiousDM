@@ -51,12 +51,12 @@ Advances. Some improvements open at your 3rd, 6th, 9th or 12th Advance;
 each still costs an Advance. Core Rules <a
 href="../core-rules/#core-advancement">§12</a>.</p>
 <p><strong>Adversary.</strong> Opposition represented by a simplified
-entry with action ratings, Grit, Guard, tags and listed features.
-Ordinary adversaries have no character pools or generic Effort. Woe
-funds only listed purchases; it grants no generic purchase of additional
-Power. See also Grit; Rank; Role; Special. Running Syntyche <a
-href="../running-syntyche/#adv-principles">§1</a> Core Rules <a
-href="../core-rules/#core-doubles">§2.6</a>.</p>
+entry with action ratings, Grit, <em>Strong in</em> and <em>Poor in</em>
+conflict types, tags and listed features. Ordinary adversaries have no
+character pools or generic Effort. Woe funds only listed purchases; it
+grants no generic purchase of additional Power. See also Grit; Rank;
+Role; Special. Running Syntyche <a href="../running-syntyche/#adv-principles">§1</a>
+Core Rules <a href="../core-rules/#core-doubles">§2.6</a>.</p>
 <p><strong>Affliction.</strong> A harmful condition with an ongoing or
 unusual cause, such as disease, poison, possession or a curse. Its
 source determines worsening, treatment and recovery rather than the
@@ -226,6 +226,11 @@ href="../core-rules/#core-starting-resources">§3.6</a> Module D.7.</p>
 another scene or understand the case. A fitting skill at +1 or higher
 finds it without cost or roll; missing expertise must not make it
 permanently inaccessible. Module F.1.</p>
+<p><strong>Cornered.</strong> A boss phase that triggers once, at the
+end of a volley, when every escort is cleared or the side’s total is at
+or below half its fixed starting value. A boss that started without
+escorts uses only the half trigger. Running Syntyche <a
+href="../running-syntyche/#adv-boss-phases">§9</a>.</p>
 <p><strong>Create.</strong> Spend 2 Power for a justified scene Truth,
 or 2 per Situational Condition rating. +1 Power allows it to outlast the
 scene, subject to its ending condition. Core Rules <a
@@ -283,18 +288,18 @@ the rating or lower. Module A.2.</p>
 +2 points to one pool, two fixed double-sided tags and a suggested
 Instinct. Core Rules <a href="../core-rules/#core-sentence">§3.1</a>.</p>
 <p><strong>Disarm.</strong> A 3-Power Maneuver purchase disabling a
-named weapon, asset or key tag for the conflict. It removes an action
-category only if that asset was the side’s sole plausible means of
-performing it. Core Rules <a
-href="../core-rules/#core-actions-effects">§10.7</a>.</p>
+named weapon, shield, asset or key tag for the rest of the conflict. It
+can’t disable worn armour. It removes an action category only if that
+asset was the side’s sole plausible means of performing it. Core Rules
+<a href="../core-rules/#core-actions-effects">§10.7</a>.</p>
 <p><strong>Discover.</strong> Spend 1 Power per true, useful GM answer.
 In conflicts, questions must follow from the successful action, not
 unrelated or remote investigation. Core Rules <a
 href="../core-rules/#core-actions-effects">§10.7</a>.</p>
-<p><strong>Disposition.</strong> One shared total measuring a side’s
-ability to pursue its conflict objective, not individual health. Losing
-it does not automatically drain pools, inflict statuses or remove
-participants. Core Rules <a
+<p><strong>Disposition.</strong> A side’s shared total measuring its
+ability to pursue its conflict objective, not individual health. A boss
+side divides it into shares. Losing it does not automatically drain
+pools or inflict statuses. Core Rules <a
 href="../core-rules/#core-actions-effects">§10.7</a>.</p>
 <p><strong>Disrupt.</strong> Spend 3 Power to cancel or delay an
 established prepared action, or remove 1 available GM Woe. It cannot
@@ -348,6 +353,11 @@ href="../core-rules/#core-actions-effects">§10.7</a>.</p>
 Woe on its listed trigger. It supplies no Power and does not count
 toward the tag cap. Core Rules <a
 href="../core-rules/#core-escalation">§9.3</a>.</p>
+<p><strong>Escort.</strong> Any participant on a boss side other than
+the boss. A minion group counts as one escort. An escort holds its own
+share of Disposition and is cleared when that share reaches 0, or if it
+starts with none. Running Syntyche <a
+href="../running-syntyche/#adv-bosses-escorts">§9.2</a>.</p>
 <p><strong>Exchange.</strong> Three volleys of a scripted conflict. If
 it continues, both sides commit a new exchange. Core Rules <a
 href="../core-rules/#core-scripting-volleys">§10.5</a>.</p>
@@ -420,12 +430,9 @@ hardships as it fills. Module B.2.</p>
 Exposed, Shaken, Sick and Broken, gained in that order under Module B.
 Each has specific effects and removal requirements, no ordinary tier, no
 stacking and no Resistance. Module B.3.</p>
-<p><strong>Grit.</strong> An adversary’s contribution to starting shared
-Disposition, not an individual health track to deplete. Running Syntyche
-<a href="../running-syntyche/#adv-card">§2</a>.</p>
-<p><strong>Guard.</strong> Added to Standard 15 when a PC’s independent
-conflict roll targets that adversary. It modifies Difficulty, not a
-versus total. Running Syntyche <a href="../running-syntyche/#adv-card">§2</a>.</p>
+<p><strong>Grit.</strong> An adversary’s number from its Rank, which
+sets its action ratings and Disposition value. Not an individual health
+track. Running Syntyche <a href="../running-syntyche/#adv-card">§2</a>.</p>
 <h2 id="h">H</h2>
 <p><strong>Haven.</strong> In Module D, shelter, food and sufficient
 safety to begin downtime. Arrival does not automatically refill pools,
@@ -553,6 +560,11 @@ href="../core-rules/#core-running-dry">§6.1</a>.</p>
 to a side’s objective and bound by its stakes. Participation grants no
 separate Disposition track. Core Rules <a
 href="../core-rules/#core-setup">§10.2</a>.</p>
+<p><strong>Paramount limits.</strong> A victory can drive off a
+Paramount adversary and gain concessions, but can’t kill or capture it
+or make it give up its Wants unless the PCs know one of its weaknesses
+and have a real means to use it. Running Syntyche <a
+href="../running-syntyche/#adv-building-adversary">§3</a>.</p>
 <p><strong>Permission.</strong> The expertise, tools, credentials, Truth
 or other fictional basis making an approach possible. Not a bonus or
 guaranteed success. Core Rules <a
@@ -565,10 +577,12 @@ E.4.</p>
 state of tier 1–6. Apply the highest relevant helpful and harmful tiers;
 its scope may also restrict possibility. See also Stacking; Tier. Core
 Rules <a href="../core-rules/#core-personal-statuses">§5.1</a>.</p>
-<p><strong>Phased boss.</strong> An eligible adversary designated before
-setup to use Boss Phases. Thresholds use a fixed starting-Disposition
-reference. Rank or importance alone grants no phases. Running Syntyche
-<a href="../running-syntyche/#adv-boss-phases">§9</a>.</p>
+<p><strong>Phased boss.</strong> An Established, Great or Paramount
+adversary designated before setup to use Boss Phases, at most one per
+side. Its side divides Disposition into shares. Thresholds use a fixed
+starting-Disposition reference. Rank or importance alone grants no
+phases. Running Syntyche <a href="../running-syntyche/#adv-boss-phases">§9</a> <a
+href="../running-syntyche/#adv-bosses-escorts">§9.2</a>.</p>
 <p><strong>Playbook.</strong> The character sentence’s noun, defining
 role and methods through base pools, Edge, an anchor skill, tags,
 abilities, XP trigger, gear and relationship prompts. The six generic
@@ -819,9 +833,6 @@ href="../core-rules/#core-being-taken-out">§6.4</a>.</p>
 <p><strong>Tell.</strong> An observable sign hinting at an adversary’s
 best action or tactic, without automatically revealing its whole script.
 Running Syntyche <a href="../running-syntyche/#adv-principles">§1</a>.</p>
-<p><strong>Threat.</strong> Adversary encounter-budget cost, equal to
-Grit; not an additional health track. Running Syntyche <a
-href="../running-syntyche/#adv-card">§2</a>.</p>
 <p><strong>Tick.</strong> An Effect: spend 1 Power per segment on an
 established progress clock. A procedure may also permit removing
 progress through sabotage. It cannot substitute a duplicate clock for
