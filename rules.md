@@ -13,7 +13,7 @@ The Testament of Dust setting book isn't available to download right now.
 
 ## Online rules
 
-- [Syntyche core rulebook]({{ '/rules/core/' | relative_url }}): the full core rulebook, one page per chapter.
+- [Syntyche core rulebook](https://syntyche.skroxiousdm.com/): the full core rulebook, one page per chapter.
 
 The web edition is generated from the Typst manuscript in the Syntyche SRD repository. The PDF remains the reference layout.
 
