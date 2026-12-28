@@ -17,6 +17,12 @@ The Testament of Dust setting book isn't available to download right now.
 
 The web edition is generated from the Typst manuscript in the Syntyche SRD repository. The PDF remains the reference layout.
 
+## Play on Foundry VTT
+
+- [Syntyche for Foundry VTT](https://github.com/SkroxiousDM/SyntycheFoundry#install-it): the core rules as a game system for Foundry Virtual Tabletop v14, with install steps.
+
+The system is free and in early development. You need your own copy of Foundry.
+
 ## Published editions
 
 Links to published editions on itch.io will be added when their product pages are ready.
